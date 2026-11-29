@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>L'agriculteur dans Résilience 2045 : producteur d'énergie, gestionnaire du territoire, gardien des sols | Résilience 2045</title>
+  <meta name="description" content="Ce que Résilience 2045 change pour l'agriculture : valoriser ses déchets en énergie, gérer ses bois en réduisant le risque d'incendie, remettre en valeur les terres inutilisées, réduire ses dépenses d'énergie et d'engrais, améliorer ses sols et être payé pour le carbone retiré.">
+  <link rel="canonical" href="https://resilience2045.fr/agriculture-resilience.html">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1J0GBHR98B"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-1J0GBHR98B');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Source+Serif+4:ital,wght@0,300;0,600;1,300&display=swap" rel="stylesheet">
+  <style>
+    /* ── Tokens (identiques au reste du site) ─────────────────────── */
+    :root {
+      --vert:       #2D6A4F;
+      --vert-m:     #40916C;
+      --vert-l:     #74C69D;
+      --vert-xl:    #D8F3DC;
+      --vert-xxl:   #F0FBF3;
+      --orange:     #E76F51;
+      --orange-l:   #FFF0EB;
+      --gris-900:   #1A202C;
+      --gris-700:   #4A5568;
+      --gris-500:   #718096;
+      --gris-200:   #EDF2F7;
+      --gris-100:   #F7FAFC;
+      --blanc:      #FFFFFF;
+      --radius:     8px;
+      --radius-l:   14px;
+      --ombre:      0 2px 8px rgba(0,0,0,.07), 0 1px 2px rgba(0,0,0,.05);
+      --ombre-hover:0 6px 20px rgba(45,106,79,.15), 0 2px 6px rgba(0,0,0,.08);
+      --transition: .22s ease;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 16px; line-height: 1.65;
+      color: var(--gris-700); background: var(--blanc);
+    }
+    a { color: inherit; text-decoration: none; }
+
+    /* ── Navigation ───────────────────────────────────────────────── */
+    .nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(255,255,255,.97);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--gris-200);
+    }
+    .nav-inner {
+      max-width: 1120px; margin: 0 auto; padding: 0 2rem;
+      display: flex; align-items: center; gap: 2rem; height: 56px;
+    }
+    .nav-logo {
+      font-weight: 700; font-size: .9rem; letter-spacing: .04em;
+      color: var(--vert); text-transform: uppercase; white-space: nowrap;
+    }
+    .nav-logo span { color: var(--gris-500); font-weight: 400; }
+    .nav-links {
+      display: flex; gap: 1.4rem; list-style: none;
+      font-size: .875rem; color: var(--gris-700); margin-left: auto;
+    }
+    .nav-links a:hover { color: var(--vert); }
+    .nav-links a.active { color: var(--vert); font-weight: 600; }
+
+    /* ── Hero ─────────────────────────────────────────────────────── */
+    .hero {
+      background: linear-gradient(135deg, var(--vert) 0%, #1B4332 100%);
+      padding: 5rem 2rem 4rem; position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: ''; position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+    .hero-inner { max-width: 860px; margin: 0 auto; position: relative; z-index: 1; }
+    .hero-eyebrow {
+      display: inline-flex; align-items: center; gap: .6rem;
+      background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.2);
+      border-radius: 100px; padding: .35rem 1rem;
+      font-size: .8rem; font-weight: 500; letter-spacing: .08em;
+      text-transform: uppercase; color: var(--vert-l); margin-bottom: 1.5rem;
+    }
+    .hero-eyebrow::before {
+      content: ''; width: 6px; height: 6px; border-radius: 50%;
+      background: var(--vert-l); flex-shrink: 0;
+    }
+    .hero h1 {
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-weight: 600; font-size: clamp(1.8rem, 4vw, 2.8rem);
+      line-height: 1.2; color: var(--blanc); margin-bottom: 1.2rem;
+    }
+    .hero-sub {
+      font-size: 1.05rem; line-height: 1.7;
+      color: rgba(255,255,255,.82); max-width: 700px;
+    }
+
+    /* ── Message central ──────────────────────────────────────────── */
+    .message { max-width: 860px; margin: 3rem auto 0; padding: 0 2rem; }
+    .message-box {
+      background: var(--orange-l); border-left: 4px solid var(--orange);
+      border-radius: var(--radius); padding: 1.4rem 1.6rem;
+    }
+    .message-box p { font-size: 1rem; line-height: 1.75; color: var(--gris-900); }
+    .message-box p + p { margin-top: .7rem; }
+    .message-box strong { color: var(--orange); }
+
+
+    /* ── Image de la baignoire ────────────────────────────────────── */
+    .baignoire { max-width: 860px; margin: 2rem auto 0; padding: 0 2rem; }
+    .baignoire-box {
+      background: #F4F8FC; border: 1px solid #D3E2F0; border-radius: var(--radius-l);
+      padding: 1.4rem 1.6rem; display: flex; gap: 1.6rem; align-items: center;
+    }
+    .baignoire-box svg { flex: 0 0 320px; width: 320px; height: auto; }
+    .baignoire-txt h2 {
+      font-family: 'Source Serif 4', Georgia, serif; font-weight: 600;
+      font-size: 1.15rem; color: #1F4E79; margin-bottom: .5rem;
+    }
+    .baignoire-txt p { font-size: .93rem; line-height: 1.7; color: var(--gris-700); }
+    .baignoire-txt p + p { margin-top: .6rem; }
+    .baignoire-txt strong { color: var(--gris-900); }
+    .baignoire-note { font-size: .84rem !important; color: var(--gris-500) !important; }
+    @media (max-width: 700px) {
+      .baignoire-box { flex-direction: column; align-items: stretch; }
+      .baignoire-box svg { flex-basis: auto; width: 100%; max-width: 320px; margin: 0 auto; }
+    }
+
+    /* ── Chaîne des quatre étapes ─────────────────────────────────── */
+    .chaine { max-width: 860px; margin: 2.5rem auto 0; padding: 0 2rem; }
+    .chaine-grid { display: flex; gap: .5rem; align-items: stretch; }
+    .chaine-etape {
+      flex: 1 1 0; min-width: 0; display: block; color: inherit;
+      background: #fff; border: 1px solid #DDE7E0; border-top: 4px solid var(--c);
+      border-radius: 8px; padding: .75rem .8rem;
+    }
+    .chaine-etape:hover { border-color: var(--c); }
+    .chaine-num { font-size: .72rem; font-weight: 700; letter-spacing: .06em; color: var(--c); text-transform: uppercase; }
+    .chaine-titre { font-weight: 700; font-size: .92rem; line-height: 1.3; margin: .2rem 0; color: var(--gris-900); }
+    .chaine-txt { font-size: .8rem; line-height: 1.45; color: #555; }
+    .chaine-fleche { flex: 0 0 auto; align-self: center; color: #9AB; font-size: 1.2rem; }
+
+    /* ── Étapes ───────────────────────────────────────────────────── */
+    .etapes { max-width: 860px; margin: 0 auto; padding: 2.5rem 2rem 1rem; }
+    .etape {
+      background: var(--blanc); border: 1px solid var(--gris-200);
+      border-radius: var(--radius-l); box-shadow: var(--ombre);
+      margin-bottom: 2rem; overflow: hidden; scroll-margin-top: 80px;
+      border-top: 5px solid var(--c);
+      transition: box-shadow var(--transition), transform var(--transition);
+    }
+    .etape:hover { box-shadow: var(--ombre-hover); transform: translateY(-2px); }
+    .etape-top { padding: 1.5rem 1.8rem .4rem; display: flex; gap: 1.1rem; align-items: flex-start; }
+    .etape-num {
+      flex-shrink: 0; width: 44px; height: 44px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Source Serif 4', serif; font-weight: 600; font-size: 1.15rem;
+      color: var(--c); background: var(--bg); border: 2px solid var(--bd);
+    }
+    .etape-question {
+      font-size: .74rem; font-weight: 600; letter-spacing: .1em;
+      text-transform: uppercase; color: var(--c); margin-bottom: .3rem;
+    }
+    .etape-titre {
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-weight: 600; font-size: 1.3rem; line-height: 1.3; color: var(--gris-900);
+    }
+    .etape-body { padding: .8rem 1.8rem 1.4rem; }
+    .etape-body p { font-size: .95rem; line-height: 1.7; margin-bottom: .8rem; }
+    .etape-body strong { color: var(--gris-900); }
+    .chiffres { display: flex; flex-wrap: wrap; gap: .7rem; margin: 1rem 0 .4rem; }
+    .chiffre-pill {
+      background: var(--bg); border: 1px solid var(--bd);
+      border-radius: var(--radius); padding: .5rem .9rem; font-size: .8rem;
+    }
+    .chiffre-pill strong { display: block; font-size: 1.05rem; font-weight: 700; color: var(--c); line-height: 1.25; }
+    .chiffre-pill span { color: var(--gris-500); }
+    .etape-footer {
+      border-top: 1px solid var(--gris-200); padding: 1rem 1.8rem;
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .8rem;
+    }
+    .etape-doc { font-size: .82rem; color: var(--gris-500); }
+    .etape-doc strong { color: var(--gris-700); font-weight: 600; }
+    .btn {
+      display: inline-flex; align-items: center; gap: .5rem;
+      background: var(--c); color: var(--blanc);
+      font-size: .875rem; font-weight: 600; padding: .6rem 1.2rem;
+      border-radius: var(--radius); transition: filter var(--transition), transform var(--transition);
+    }
+    .btn:hover { filter: brightness(.9); transform: translateY(-1px); }
+    .btn svg { width: 15px; height: 15px; flex-shrink: 0; }
+
+    /* ── Décisions ────────────────────────────────────────────────── */
+    .decisions { max-width: 860px; margin: 0 auto 4rem; padding: 0 2rem; }
+    .decisions-box {
+      background: var(--vert-xxl); border: 1px solid var(--vert-xl);
+      border-radius: var(--radius-l); padding: 1.8rem 2rem;
+    }
+    .decisions-box h2 {
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-weight: 600; font-size: 1.3rem; color: var(--vert); margin-bottom: 1rem;
+    }
+    .decisions-box ol { list-style: none; counter-reset: d; display: flex; flex-direction: column; gap: .8rem; }
+    .decisions-box li {
+      counter-increment: d; display: flex; gap: .9rem; align-items: flex-start;
+      background: var(--blanc); border: 1px solid var(--vert-xl);
+      border-radius: var(--radius); padding: .9rem 1rem;
+      font-size: .93rem; line-height: 1.6; color: var(--gris-700);
+    }
+    .decisions-box li::before {
+      content: counter(d); flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%;
+      background: var(--vert); color: var(--blanc); font-weight: 700; font-size: .85rem;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .decisions-box li strong { color: var(--gris-900); }
+    .decisions-note { font-size: .85rem; color: var(--gris-500); margin-top: 1.1rem; line-height: 1.6; }
+    .decisions-note a { color: var(--vert); text-decoration: underline; }
+
+    /* ── Footer ───────────────────────────────────────────────────── */
+    footer {
+      background: var(--vert); color: rgba(255,255,255,.7);
+      text-align: center; padding: 1.8rem; font-size: .82rem;
+    }
+    footer a { color: rgba(255,255,255,.9); text-decoration: underline; }
+    footer strong { color: var(--blanc); }
+
+    /* ── Responsive ───────────────────────────────────────────────── */
+    @media (max-width: 700px) {
+      .chaine-grid { flex-wrap: wrap; }
+      .chaine-fleche { display: none; }
+      .chaine-etape { flex: 1 1 100%; }
+    }
+    @media (max-width: 600px) {
+      .nav-links { display: none; }
+      .hero { padding: 3.5rem 1.2rem 3rem; }
+      .message, .chaine, .etapes, .decisions { padding-left: 1.2rem; padding-right: 1.2rem; }
+      .etape-top, .etape-body, .etape-footer { padding-left: 1.2rem; padding-right: 1.2rem; }
+      .etape-footer { flex-direction: column; align-items: flex-start; }
+      .decisions-box { padding: 1.4rem 1.2rem; }
+    }
+
+    /* ── Impression ───────────────────────────────────────────────── */
+    @media print {
+      .nav { display: none; }
+      .hero { padding: 2rem; }
+      .etape { box-shadow: none; break-inside: avoid; }
+      .etape:hover { transform: none; }
+    }
+  
+    /* ── Schéma des flux ─────────────────────────────────────────── */
+    .flux { max-width: 860px; margin: 2rem auto 0; padding: 0 2rem; }
+    .flux-box { background: var(--vert-xxl); border: 1px solid var(--vert-xl); border-radius: var(--radius-l); padding: 1.4rem 1.4rem 1rem; }
+    .flux-box h2 { font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 1.15rem; color: var(--vert); margin-bottom: .8rem; }
+    .flux-box svg { width: 100%; height: auto; display: block; }
+    .flux-note { font-size: .85rem; color: var(--gris-500); margin-top: .6rem; line-height: 1.6; }
+    .etape-body ul { margin: .2rem 0 .9rem 1.2rem; }
+    .etape-body li { font-size: .93rem; line-height: 1.65; margin-bottom: .35rem; }
+    .liens { font-size: .85rem; color: var(--gris-500); }
+    .liens a { color: var(--c); text-decoration: underline; font-weight: 500; }
+    .docs { max-width: 860px; margin: 0 auto 4rem; padding: 0 2rem; }
+    .docs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: .8rem; }
+    .doc-card { display: block; background: #fff; border: 1px solid var(--gris-200); border-radius: var(--radius); padding: .9rem 1rem; transition: border-color var(--transition); }
+    .doc-card:hover { border-color: var(--vert-m); }
+    .doc-card strong { display: block; color: var(--gris-900); font-size: .92rem; margin-bottom: .2rem; }
+    .doc-card span { font-size: .82rem; color: var(--gris-500); line-height: 1.5; display: block; }
+    .docs h2 { font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 1.3rem; color: var(--vert); margin-bottom: 1rem; }
+    @media (max-width: 600px) { .flux, .docs { padding-left: 1.2rem; padding-right: 1.2rem; } .flux-box { overflow-x: auto; } .flux-box svg { min-width: 620px; } }
+
+    /* ── Souveraineté engrais ─────────────────────────────────────── */
+    .souv { max-width: 860px; margin: 0 auto 2.5rem; padding: 0 2rem; scroll-margin-top: 80px; }
+    .souv-box { background: #FBF7EA; border: 1px solid #EBDDB0; border-top: 5px solid #8A6D1F; border-radius: var(--radius-l); padding: 1.6rem 1.8rem; }
+    .souv-box h2 { font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 1.3rem; color: var(--gris-900); margin-bottom: .3rem; }
+    .souv-eyebrow { font-size: .74rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #8A6D1F; margin-bottom: .3rem; }
+    .souv-box p { font-size: .95rem; line-height: 1.7; margin: .7rem 0; }
+    .souv-box strong { color: var(--gris-900); }
+    .souv-table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .88rem; background: #fff; }
+    .souv-table th, .souv-table td { border: 1px solid #EBDDB0; padding: .55rem .7rem; text-align: left; vertical-align: top; line-height: 1.5; }
+    .souv-table th { background: #F3EBD0; color: var(--gris-900); font-weight: 600; }
+    .souv-note { font-size: .82rem !important; color: var(--gris-500); }
+    @media (max-width: 600px) { .souv { padding-left: 1.2rem; padding-right: 1.2rem; } .souv-box { padding: 1.3rem 1.1rem; overflow-x: auto; } }
+  </style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">Résilience <span>2045</span></a>
+    <ul class="nav-links">
+      <li><a href="/">Accueil</a></li>
+      <li><a href="l-essentiel.html">L'essentiel</a></li>
+      <li><a href="documents-liste.html">Documents</a></li>
+      <li><a href="co2-climat-enchainement.html">CO₂ et climat</a></li>
+      <li><a href="notes-position-sequestration-droit.html">Notes de position</a></li>
+      <li><a href="lexique.html">Glossaire</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">Programme Résilience 2045 &mdash; Agriculture &mdash; novembre 2026</div>
+    <h1>L'agriculteur dans Résilience 2045 :<br>producteur d'énergie, gestionnaire du territoire, gardien des sols</h1>
+    <p class="hero-sub">Valoriser ses déchets, entretenir ses bois, remettre en valeur ses terres inutilisées, dépenser moins en énergie et en engrais, améliorer ses sols, produire aussi de l'électricité et être payé pour le carbone retiré : ce que le programme change concrètement pour une exploitation.</p>
+  </div>
+</section>
+
+<section class="message">
+  <div class="message-box">
+    <p><strong>Résilience n'ajoute pas de contraintes aux agriculteurs : elle leur ouvre des revenus.</strong> Les déchets, les résidus, l'entretien des bois et les terres délaissées deviennent des sources de valeur, et les coproduits reviennent à la ferme pour remplacer une partie des achats d'énergie et d'engrais.</p>
+    <p>L'agriculteur n'est plus seulement un consommateur d'intrants : il devient producteur d'énergie et acteur du retrait du carbone.</p>
+  </div>
+</section>
+
+
+<section class="message" style="margin-top:1.5rem">
+  <div style="background:var(--gris-100);border:1px solid var(--gris-200);border-radius:var(--radius);padding:1.3rem 1.6rem">
+    <p style="font-size:.95rem;line-height:1.75;color:var(--gris-700)"><strong style="color:var(--gris-900)">Ce que rassemble cette page.</strong> Elle réunit les propositions de Résilience 2045 qui peuvent renforcer l'agriculture et les territoires ruraux. Elles ont été développées dans plusieurs notes consacrées à l'énergie, à la biomasse, à la méthanisation, à la pyrogazéification, au biochar, à la fertilisation, à la gestion des espaces naturels et à la souveraineté industrielle.</p>
+    <p style="font-size:.95rem;line-height:1.75;color:var(--gris-700);margin-top:.7rem">Leur intérêt tient aussi à leur complémentarité : une même ressource peut être valorisée de plusieurs façons, les coproduits d'une filière deviennent les ressources d'une autre, et les services rendus au territoire trouvent une reconnaissance économique. Aucune ne dépend de la réalisation de toutes les autres, mais leur articulation crée des synergies.</p>
+    <p style="font-size:.95rem;line-height:1.75;color:var(--gris-700);margin-top:.7rem">Résilience ne part pas d'une page blanche : la méthanisation, les filières biomasse, l'entretien forestier et les essais de biochar existent déjà. Il s'agit de les relier, de leur donner une cohérence territoriale et de développer ce qui manque. Le programme ne prétend pas chiffrer aujourd'hui le bénéfice de chaque exploitation, qui dépendra de sa taille, de ses productions, de ses sols, de la proximité des installations et des contrats. Il identifie les mécanismes de création de valeur, au bénéfice des agriculteurs, des territoires, de la souveraineté nationale et du climat.</p>
+  </div>
+</section>
+
+<section class="flux">
+  <div class="flux-box">
+    <h2>Les flux entre la ferme et les installations</h2>
+    <svg viewBox="0 0 760 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Flux entre l'exploitation agricole, le méthaniseur et le site Résilience">
+  <defs>
+    <marker id="aR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2D6A4F"/></marker>
+    <marker id="aL" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B5562F"/></marker>
+  </defs>
+  <rect x="10" y="40" width="210" height="250" rx="14" fill="#fff" stroke="#74C69D" stroke-width="2"/>
+  <text x="115" y="70" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" font-weight="700" fill="#2D6A4F">Exploitation agricole</text>
+  <g font-family="Inter,sans-serif" font-size="12.5" fill="#4A5568">
+    <text x="30" y="102">• cultures et élevage</text>
+    <text x="30" y="126">• bois, haies, lisières</text>
+    <text x="30" y="150">• friches et terres arides</text>
+    <text x="30" y="174">• sols à améliorer</text>
+    <text x="30" y="198">• besoins en énergie</text>
+    <text x="30" y="222">• besoins en engrais</text>
+  </g>
+  <text x="115" y="262" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" font-style="italic" fill="#718096">voisinage préservé</text>
+  <rect x="540" y="20" width="210" height="120" rx="14" fill="#fff" stroke="#40916C" stroke-width="2"/>
+  <text x="645" y="52" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" font-weight="700" fill="#2D6A4F">Méthaniseur</text>
+  <text x="645" y="74" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" fill="#4A5568">à la ferme ou industriel</text>
+  <text x="645" y="96" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" fill="#4A5568">biométhane · CO₂ biogénique</text>
+  <text x="645" y="116" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" fill="#4A5568">digestat</text>
+  <rect x="540" y="190" width="210" height="120" rx="14" fill="#fff" stroke="#1F4E79" stroke-width="2"/>
+  <text x="645" y="222" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" font-weight="700" fill="#1F4E79">Site Résilience</text>
+  <text x="645" y="244" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" fill="#4A5568">pyrogazéification</text>
+  <text x="645" y="266" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" fill="#4A5568">biométhane · biochar certifié</text>
+  <text x="645" y="286" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" fill="#4A5568">CO₂ biogénique stocké</text>
+  <g font-family="Inter,sans-serif" font-size="12">
+    <line x1="222" y1="70" x2="536" y2="55" stroke="#2D6A4F" stroke-width="2" marker-end="url(#aR)"/>
+    <text x="380" y="52" text-anchor="middle" fill="#2D6A4F" font-weight="600">déchets humides, effluents</text>
+    <line x1="536" y1="110" x2="222" y2="125" stroke="#B5562F" stroke-width="2" marker-end="url(#aL)"/>
+    <text x="380" y="134" text-anchor="middle" fill="#B5562F" font-weight="600">digestat, biométhane</text>
+    <line x1="222" y1="205" x2="536" y2="220" stroke="#2D6A4F" stroke-width="2" marker-end="url(#aR)"/>
+    <text x="380" y="200" text-anchor="middle" fill="#2D6A4F" font-weight="600">ligneux, pailles, miscanthus, entretien</text>
+    <line x1="536" y1="270" x2="222" y2="265" stroke="#B5562F" stroke-width="2" marker-end="url(#aL)"/>
+    <text x="380" y="290" text-anchor="middle" fill="#B5562F" font-weight="600">biochar certifié, part du carbone, revenus</text>
+    <line x1="645" y1="142" x2="645" y2="186" stroke="#1F4E79" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#aR)"/>
+    <text x="637" y="162" text-anchor="end" fill="#1F4E79" font-size="11">digestat solide</text>
+    <text x="637" y="175" text-anchor="end" fill="#1F4E79" font-size="11">(méthaniseurs industriels)</text>
+  </g>
+</svg>
+    <p class="flux-note">La ferme fournit la biomasse ; elle reçoit en retour des produits utiles à ses sols, de l'énergie, une part du carbone rémunéré et des revenus d'entretien. Un même biochar ne fait jamais deux tours : celui qui passe par un petit méthaniseur finit au sol.</p>
+  </div>
+</section>
+
+<section class="etapes">
+
+  <article class="etape" id="dechets" style="--c:#2D6A4F;--bg:#F0FBF3;--bd:#B7E4C7">
+    <div class="etape-top">
+      <div class="etape-num">1</div>
+      <div><div class="etape-question">Producteur d'énergie</div><h2 class="etape-titre">Valoriser ses déchets et ses résidus</h2></div>
+    </div>
+    <div class="etape-body">
+      <p>Ce qui est aujourd'hui un déchet ou un coût devient une matière première payée.</p>
+      <ul>
+        <li><strong>Déchets humides</strong> (effluents, résidus de culture, cultures intermédiaires) : méthanisation, qui produit du biométhane et du CO₂ biogénique concentré, stockable.</li>
+        <li><strong>Résidus ligneux et pailles</strong> : pyrogazéification sur les sites Résilience, qui produit du biométhane, du biochar et du CO₂ biogénique.</li>
+        <li><strong>Deux schémas selon la taille des digesteurs</strong> : les méthaniseurs industriels envoient leur digestat solide en pyrolyse ; les petits méthaniseurs à la ferme épandent leur digestat et peuvent tester un biochar certifié pour stabiliser la digestion et retenir les odeurs.</li>
+      </ul></div>
+    <div class="etape-footer"><div class="liens">Pour aller plus loin : <a href="methanisation-reforme.html">Méthanisation, cahier des charges</a> · <a href="pyrogazeification-resilience.html">Pyrogazéification et biochar</a> · <a href="hub-biomasse-humide.html">Hub territorial biomasse humide</a></div></div>
+  </article>
+  <article class="etape" id="bois" style="--c:#1F4E79;--bg:#EEF4FA;--bd:#C9DCEE">
+    <div class="etape-top">
+      <div class="etape-num">2</div>
+      <div><div class="etape-question">Gestionnaire du territoire</div><h2 class="etape-titre">Gérer ses espaces boisés, protéger la biodiversité, réduire le risque d'incendie</h2></div>
+    </div>
+    <div class="etape-body">
+      <p>L'entretien des bois et des lisières, aujourd'hui rarement payé, devient un service rémunéré par la valeur de la biomasse récoltée.</p>
+      <ul>
+        <li><strong>Une gestion encadrée</strong> : principes de prélèvement, zones exclues, hiérarchie des usages, pour que la mobilisation de biomasse respecte la biodiversité.</li>
+        <li><strong>Moins de combustible, moins de risque</strong> : un feu a toujours besoin d'une étincelle, mais c'est le terrain qui le nourrit. Débroussailler et entretenir les coupures réduit la masse combustible.</li>
+        <li><strong>Des contrats d'entretien territorial</strong> financés par la vente d'énergie et de biochar, au lieu d'une dépense publique récurrente.</li>
+      </ul></div>
+    <div class="etape-footer"><div class="liens">Pour aller plus loin : <a href="gestion-forets.html">Gestion écologique des forêts</a> · <a href="biodiversite.html">Biodiversité et résilience climatique</a> · <a href="zone-c-incendie.html">Démonstrateur Gard, zone incendie</a></div></div>
+  </article>
+  <article class="etape" id="terres" style="--c:#8A6D1F;--bg:#FBF7EA;--bd:#EBDDB0">
+    <div class="etape-top">
+      <div class="etape-num">3</div>
+      <div><div class="etape-question">Valoriser les terres</div><h2 class="etape-titre">Remettre en valeur les terres inutilisées ou arides</h2></div>
+    </div>
+    <div class="etape-body">
+      <p>Les friches réellement disponibles peuvent porter une culture de transition, le miscanthus, sans concurrencer l'alimentation.</p>
+      <ul>
+        <li><strong>Un ciblage strict</strong> : ni les terres qui peuvent retrouver une production alimentaire, ni les milieux protégés (zones humides, sites Natura 2000).</li>
+        <li><strong>Un revenu stable sur 15 à 20 ans</strong>, puis la liberté de reconvertir une parcelle dont le sol a été régénéré.</li>
+        <li><strong>Une même biomasse utilisée trois fois</strong> : litière à la place de la paille, méthanisation de sa fraction dégradable, puis pyrolyse de la fibre restante.</li>
+        <li><strong>Miscanthus ou photovoltaïque</strong> : une terre délaissée peut porter l'un ou l'autre, pas les deux. Le choix dépend du sol, de l'eau et du raccordement au réseau : le miscanthus apporte la biomasse et le carbone retiré, le photovoltaïque l'électricité.</li>
+      </ul></div>
+    <div class="etape-footer"><div class="liens">Pour aller plus loin : <a href="miscanthus-resilience.html">Le miscanthus dans Résilience</a> · <a href="agriculture-mosaique.html">Agriculture, mosaïque et biodiversité</a></div></div>
+  </article>
+  <article class="etape" id="intrants" style="--c:#B5562F;--bg:#FFF4EE;--bd:#F5CDB8">
+    <div class="etape-top">
+      <div class="etape-num">4</div>
+      <div><div class="etape-question">Réduire les charges</div><h2 class="etape-titre">Dépenser moins en énergie et en engrais</h2></div>
+    </div>
+    <div class="etape-body">
+      <p>Les coproduits des sites et des méthaniseurs reviennent à la ferme et remplacent une partie des achats.</p>
+      <ul>
+        <li><strong>L'énergie</strong> : biométhane et bioGNV pour les besoins de l'exploitation, tracteur à prolongateur d'autonomie (ÉREV).</li>
+        <li><strong>L'azote</strong> : le biométhane peut remplacer le gaz fossile dans la fabrication des engrais azotés, sans dépendre d'une électricité dont le réseau doit d'abord assurer la continuité (voir <a href="#engrais" style="color:var(--c);text-decoration:underline">la souveraineté sur les engrais</a>).</li>
+        <li><strong>Le phosphore et la potasse</strong>, que la France importe en totalité : en partie recyclés par les cendres, le biochar de digestat et le digestat.</li>
+        <li><strong>Une fertilisation ramenée à l'équilibre</strong> : un biochar chargé en digestat peut mieux retenir les nutriments. On cherche la dose qui donne le meilleur rendement sans perte vers la nappe, en mesurant l'engrais économisé.</li>
+      </ul></div>
+    <div class="etape-footer"><div class="liens">Pour aller plus loin : <a href="tracteur-erev.html">Tracteur ÉREV</a> · <a href="biochar.html">Biochar dans les sols</a></div></div>
+  </article>
+  <article class="etape" id="sols" style="--c:#6B4E9B;--bg:#F5F1FB;--bd:#D9CCEE">
+    <div class="etape-top">
+      <div class="etape-num">5</div>
+      <div><div class="etape-question">Gardien des sols et du climat</div><h2 class="etape-titre">Améliorer ses sols et être payé pour le carbone retiré</h2></div>
+    </div>
+    <div class="etape-body">
+      <p>Dans Résilience, la première fonction du biochar est climatique : retirer du carbone et le stocker durablement. Sa valeur agronomique vient ensuite, recherchée et optimisée.</p>
+      <ul>
+        <li><strong>Seul un biochar certifié</strong>, produit par un procédé contrôlé et tracé lot par lot, peut être appelé biochar, épandu comme tel et rémunéré comme carbone retiré.</li>
+        <li><strong>Jamais apporté brut</strong> : chargé en digestat et mûri, ou co-composté, pour retenir l'eau et les nutriments dès son arrivée au champ.</li>
+        <li><strong>Une part du crédit carbone reversée à l'agriculteur</strong>, inscrite au contrat.</li>
+        <li><strong>Deux voies de retrait</strong> qui se cumulent : le biochar au sol et le CO₂ biogénique concentré, stocké de façon permanente.</li>
+      </ul></div>
+    <div class="etape-footer"><div class="liens">Pour aller plus loin : <a href="biochar.html">Biochar dans les sols</a> · <a href="Note_Biochar_Digestat_Fertilisants.pdf" target="_blank" rel="noopener">Note biochar et digestat (PDF)</a></div></div>
+  </article>
+  <article class="etape" id="voisinage" style="--c:#4A5568;--bg:#F7FAFC;--bd:#E2E8F0">
+    <div class="etape-top">
+      <div class="etape-num">6</div>
+      <div><div class="etape-question">Condition d'existence</div><h2 class="etape-titre">Un voisinage préservé</h2></div>
+    </div>
+    <div class="etape-body">
+      <p>Sans acceptation locale, la filière ne se fera pas. L'absence de gêne est conçue et contrôlée comme la qualité des produits.</p>
+      <ul>
+        <li>Digestion complète, ammoniac maîtrisé, formulation et stockage en bâtiments fermés avec traitement de l'air.</li>
+        <li>Biochar humidifié ou granulé, citernes fermées, épandage par pendillards ou injection, enfouissement rapide.</li>
+        <li>Mesures d'odeur en limite de site, registre des plaintes, comité local de suivi avec les riverains et les élus.</li>
+      </ul></div>
+    <div class="etape-footer"><div class="liens">Pour aller plus loin : <a href="Note_Biochar_Digestat_Fertilisants.pdf" target="_blank" rel="noopener">Note biochar et digestat (PDF)</a></div></div>
+  </article>
+
+  <article class="etape" id="solaire" style="--c:#B7791F;--bg:#FFFAEB;--bd:#F6E0A8">
+    <div class="etape-top">
+      <div class="etape-num">7</div>
+      <div><div class="etape-question">Producteur d'électricité</div><h2 class="etape-titre">Produire aussi de l'électricité, sans sacrifier la production agricole</h2></div>
+    </div>
+    <div class="etape-body">
+      <p>L'agrivoltaïsme peut apporter un revenu de plus et, avec la sécheresse, une ombre utile aux cultures et au bétail. Le cadre existe : le décret du 8 avril 2024 exige que la parcelle garde au moins 90 % du rendement d'une parcelle témoin, que les panneaux ne couvrent pas plus de 40 % du sol, que l'installation rende un service à l'agriculture (protection contre la chaleur ou les intempéries, bien-être animal) et qu'elle obtienne l'avis conforme de la commission départementale (CDPENAF).</p>
+      <ul>
+        <li><strong>Un débouché pour le surplus</strong> : le solaire produit surtout l'été, à la mi-journée, quand le réseau n'en a pas besoin. Dans Résilience, ce surplus n'est pas perdu : des électrolyseurs le transforment en hydrogène, combiné au CO₂ biogénique des sites pour produire du méthane stockable jusqu'à l'hiver.</li>
+        <li><strong>Des critiques à entendre</strong> : paysage, loyers qui font monter le prix des terres et gênent l'installation des jeunes, projets où l'agriculture n'est qu'un prétexte.</li>
+        <li><strong>Trois règles</strong> : l'agriculture d'abord, contrôlée dans la durée ; une concertation avec les riverains avant tout projet ; un déploiement selon les besoins du système électrique, et non partout sous la pression des subventions.</li>
+      </ul>
+    </div>
+    <div class="etape-footer"><div class="liens">Pour aller plus loin : <a href="mix-energetique.html">Mix énergétique 2045</a> · <a href="Stockage_Energie_V11.pdf" target="_blank" rel="noopener">Stockage de l'énergie (PDF, § 7.1)</a> · <a href="https://www.legifrance.gouv.fr/jorf/id/JORFSCTA000049386046" target="_blank" rel="noopener">Décret du 8 avril 2024</a></div></div>
+  </article>
+</section>
+
+
+<section class="souv" id="engrais">
+  <div class="souv-box">
+    <div class="souv-eyebrow">Souveraineté agricole</div>
+    <h2>Fabriquer nos engrais azotés avec du biométhane, pas avec de l'électricité</h2>
+    <p>La France importe l'essentiel de ses engrais azotés. Les rares usines encore en activité ne suffisent pas, et une seule fabrique encore des engrais complexes (NPK). Reconstruire une production nationale est une question de souveraineté. La vraie question est : avec quelle énergie ?</p>
+    <p>L'ammoniac, base de tous les engrais azotés, se fabrique aujourd'hui à partir de gaz naturel. On peut le fabriquer à partir d'hydrogène électrolytique, mais il faut alors une électricité massive et continue : pour couvrir les besoins français, de l'ordre de 25 TWh par an, soit environ 3 GW en continu, l'équivalent de deux réacteurs EPR2. Or le parc nucléaire que prévoit Résilience est déjà dimensionné au maximum, et il doit d'abord assurer la continuité du réseau électrique.</p>
+    <table class="souv-table">
+      <tr><th></th><th>Voie électrique (électrolyse)</th><th>Voie Résilience (biométhane)</th></tr>
+      <tr><td><strong>Énergie pour les besoins français</strong></td><td>~25 TWh d'électricité par an, en continu</td><td>~18 à 21 TWh de biométhane par an</td></tr>
+      <tr><td><strong>Continuité</strong></td><td>Une usine chimique doit tourner en continu : elle ajoute une charge lourde à un réseau déjà sollicité</td><td>Le biométhane, régularisé par les stockages souterrains de gaz, fournit la base continue</td></tr>
+      <tr><td><strong>Outil industriel</strong></td><td>Électrolyseurs à construire, technologie à l'échelle encore à démontrer</td><td>Procédé de reformage existant : le biométhane remplace le gaz fossile sans changer l'usine</td></tr>
+      <tr><td><strong>Carbone</strong></td><td>Très faible empreinte, si l'électricité est bas-carbone</td><td>Le CO₂ du procédé, concentré et biogénique, peut être stocké : c'est alors un retrait (utilisé pour fabriquer de l'urée, ce n'est qu'une valorisation)</td></tr>
+    </table>
+    <p>Le biométhane n'exclut pas l'électrolyse : celle-ci peut venir en complément, là où l'électricité est disponible. Mais la base de la production d'azote doit reposer sur une énergie stockable et continue.</p>
+    <p><strong>Ce volet complète le biochar et le digestat.</strong> L'azote vient du biométhane, le phosphore et la potasse en partie des cendres, du biochar de digestat et du digestat, et le biochar chargé permet de mieux retenir ces nutriments et de réduire les doses. Ensemble, ils forment une chaîne française de fertilisation, de la biomasse au champ.</p>
+    <p>Le mécanisme d'ajustement carbone aux frontières, définitif depuis le 1er janvier 2026 et appliqué aux engrais importés, réduit progressivement l'avantage des engrais produits à partir de gaz fossile bon marché.</p>
+    <p class="souv-note">Ordres de grandeur établis par Résilience à partir des livraisons d'engrais azotés en France (UNIFA, campagne 2024-2025, environ 1,85 Mt d'azote) et des consommations spécifiques des procédés : environ 10 à 11 MWh d'électricité par tonne d'ammoniac par électrolyse, environ 8 à 9 MWh de gaz par tonne par reformage.</p>
+  </div>
+</section>
+
+<section class="decisions">
+  <div class="decisions-box">
+    <h2>Ce qui reste à démontrer</h2>
+    <p style="font-size:.93rem;line-height:1.65;margin-bottom:1rem">Il faut distinguer ce qui existe déjà (méthanisation, filières biomasse, entretien forestier, premiers essais de biochar), ce qui reste à développer (sites de pyrogazéification, biochar certifié, filière de fertilisants, engrais azotés au biométhane) et les effets qui restent à mesurer au champ et dans les territoires.</p>
+    <ol>
+      <li><span><strong>La qualité d'abord.</strong> Un référentiel commun de contrôle (procédé, lots, traçabilité) validé par un organisme certificateur, puis des premiers lots de biochar certifiés.</span></li>
+      <li><span><strong>Des essais au champ comparables.</strong> Plusieurs campagnes, sur plusieurs sols, comparant biochar certifié chargé à dose faible, fertilisation conventionnelle complète et fertilisation réduite, en mesurant le rendement, les pertes d'azote et l'engrais économisé.</span></li>
+      <li><span><strong>Un verrou réglementaire à lever.</strong> L'admission des digestats comme matière de pyrolyse dans le règlement européen sur les fertilisants conditionne la cascade méthanisation-pyrolyse ; elle ne concerne pas les sites alimentés en bois et en pailles.</span></li>
+      <li><span><strong>Un chiffrage à l'hectare.</strong> Le bilan économique sera établi à partir des essais, transport, stockage, séchage et épandage compris : aucun chiffre n'est avancé sans source.</span></li>
+    </ol>
+    <p class="decisions-note">Le détail des obligations, des contrôles et des mises au point figure dans la <a href="Note_Biochar_Digestat_Fertilisants.pdf" target="_blank" rel="noopener">note biochar et digestat</a>.</p>
+  </div>
+</section>
+
+
+<section class="message" style="margin:0 auto 3rem">
+  <div class="message-box">
+    <p><strong>Résilience ne demande pas à l'agriculture de porter seule le coût de la transition écologique.</strong> Elle cherche à faire de ses ressources, de ses activités et de ses services au territoire des sources de valeur, de souveraineté et de réparation climatique.</p>
+  </div>
+</section>
+
+<section class="docs">
+  <h2>Pour approfondir</h2>
+  <div class="docs-grid">
+    <a class="doc-card" href="agriculture-mosaique.html"><strong>Agriculture, mosaïque et biodiversité</strong><span>Pourquoi ni l'intensification ni l'abandon ne suffisent.</span></a>
+    <a class="doc-card" href="miscanthus-resilience.html"><strong>Le miscanthus dans Résilience</strong><span>Culture de transition, litière, boucle territoriale.</span></a>
+    <a class="doc-card" href="methanisation-reforme.html"><strong>Méthanisation, cahier des charges</strong><span>Intrants, seuils, articulation avec la pyrogazéification.</span></a>
+    <a class="doc-card" href="pyrogazeification-resilience.html"><strong>Pyrogazéification et biochar</strong><span>Valeurs de référence des sites Résilience.</span></a>
+    <a class="doc-card" href="biochar.html"><strong>Biochar dans les sols</strong><span>Fertilité, rétention d'eau, carbone durable.</span></a>
+    <a class="doc-card" href="Note_Biochar_Digestat_Fertilisants.pdf" target="_blank" rel="noopener"><strong>Biochar et digestat : vers une filière de fertilisants</strong><span>Obligations, contrôles, mises au point (PDF).</span></a>
+    <a class="doc-card" href="gestion-forets.html"><strong>Gestion écologique des forêts</strong><span>Prélèvements, zones exclues, hiérarchie des usages.</span></a>
+    <a class="doc-card" href="zone-c-incendie.html"><strong>Démonstrateur Gard</strong><span>La coupure de combustible devient un gisement rémunéré.</span></a>
+    <a class="doc-card" href="tracteur-erev.html"><strong>Tracteur ÉREV</strong><span>L'architecture ÉREV appliquée à l'exploitation.</span></a>
+  </div>
+</section>
+
+<footer>
+  <strong>Programme Résilience 2045</strong> · Jacques Diez · Novembre 2026<br>
+  <a href="https://resilience2045.fr">resilience2045.fr</a> ·
+  <a href="documents-liste.html">Catalogue de documents</a>
+</footer>
+
+</body>
+</html>
