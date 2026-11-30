@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Protéger le présent : canicules, manque d'eau, pluies diluviennes | Résilience 2045</title>
-  <meta name="description" content="Résilience 2045 prépare le futur, mais le climat a déjà changé : solutions techniquement et économiquement fondées contre les canicules, le manque d'eau et les pluies diluviennes, et fiches territoriales (delta de l'Aa et Calaisis, pays de Caux).">
+  <meta name="description" content="Résilience 2045 prépare le futur, mais le climat a déjà changé : solutions techniquement et économiquement fondées contre les canicules, le manque d'eau et les pluies diluviennes, et fiches territoriales sur cinq territoires : delta de l'Aa et Calaisis, pays de Caux, Pyrénées-Orientales, Gard et Var.">
   <link rel="canonical" href="https://resilience2045.fr/proteger-le-present.html">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-1J0GBHR98B"></script>
@@ -115,40 +115,6 @@
     .message-box strong { color: var(--orange); }
 
 
-    /* ── Image de la baignoire ────────────────────────────────────── */
-    .baignoire { max-width: 860px; margin: 2rem auto 0; padding: 0 2rem; }
-    .baignoire-box {
-      background: #F4F8FC; border: 1px solid #D3E2F0; border-radius: var(--radius-l);
-      padding: 1.4rem 1.6rem; display: flex; gap: 1.6rem; align-items: center;
-    }
-    .baignoire-box svg { flex: 0 0 320px; width: 320px; height: auto; }
-    .baignoire-txt h2 {
-      font-family: 'Source Serif 4', Georgia, serif; font-weight: 600;
-      font-size: 1.15rem; color: #1F4E79; margin-bottom: .5rem;
-    }
-    .baignoire-txt p { font-size: .93rem; line-height: 1.7; color: var(--gris-700); }
-    .baignoire-txt p + p { margin-top: .6rem; }
-    .baignoire-txt strong { color: var(--gris-900); }
-    .baignoire-note { font-size: .84rem !important; color: var(--gris-500) !important; }
-    @media (max-width: 700px) {
-      .baignoire-box { flex-direction: column; align-items: stretch; }
-      .baignoire-box svg { flex-basis: auto; width: 100%; max-width: 320px; margin: 0 auto; }
-    }
-
-    /* ── Chaîne des quatre étapes ─────────────────────────────────── */
-    .chaine { max-width: 860px; margin: 2.5rem auto 0; padding: 0 2rem; }
-    .chaine-grid { display: flex; gap: .5rem; align-items: stretch; }
-    .chaine-etape {
-      flex: 1 1 0; min-width: 0; display: block; color: inherit;
-      background: #fff; border: 1px solid #DDE7E0; border-top: 4px solid var(--c);
-      border-radius: 8px; padding: .75rem .8rem;
-    }
-    .chaine-etape:hover { border-color: var(--c); }
-    .chaine-num { font-size: .72rem; font-weight: 700; letter-spacing: .06em; color: var(--c); text-transform: uppercase; }
-    .chaine-titre { font-weight: 700; font-size: .92rem; line-height: 1.3; margin: .2rem 0; color: var(--gris-900); }
-    .chaine-txt { font-size: .8rem; line-height: 1.45; color: #555; }
-    .chaine-fleche { flex: 0 0 auto; align-self: center; color: #9AB; font-size: 1.2rem; }
-
     /* ── Étapes ───────────────────────────────────────────────────── */
     .etapes { max-width: 860px; margin: 0 auto; padding: 2.5rem 2rem 1rem; }
     .etape {
@@ -177,72 +143,14 @@
     .etape-body { padding: .8rem 1.8rem 1.4rem; }
     .etape-body p { font-size: .95rem; line-height: 1.7; margin-bottom: .8rem; }
     .etape-body strong { color: var(--gris-900); }
-    .chiffres { display: flex; flex-wrap: wrap; gap: .7rem; margin: 1rem 0 .4rem; }
-    .chiffre-pill {
-      background: var(--bg); border: 1px solid var(--bd);
-      border-radius: var(--radius); padding: .5rem .9rem; font-size: .8rem;
-    }
-    .chiffre-pill strong { display: block; font-size: 1.05rem; font-weight: 700; color: var(--c); line-height: 1.25; }
-    .chiffre-pill span { color: var(--gris-500); }
-    .etape-footer {
-      border-top: 1px solid var(--gris-200); padding: 1rem 1.8rem;
-      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .8rem;
-    }
-    .etape-doc { font-size: .82rem; color: var(--gris-500); }
-    .etape-doc strong { color: var(--gris-700); font-weight: 600; }
-    .btn {
-      display: inline-flex; align-items: center; gap: .5rem;
-      background: var(--c); color: var(--blanc);
-      font-size: .875rem; font-weight: 600; padding: .6rem 1.2rem;
-      border-radius: var(--radius); transition: filter var(--transition), transform var(--transition);
-    }
-    .btn:hover { filter: brightness(.9); transform: translateY(-1px); }
-    .btn svg { width: 15px; height: 15px; flex-shrink: 0; }
-
-    /* ── Décisions ────────────────────────────────────────────────── */
-    .decisions { max-width: 860px; margin: 0 auto 4rem; padding: 0 2rem; }
-    .decisions-box {
-      background: var(--vert-xxl); border: 1px solid var(--vert-xl);
-      border-radius: var(--radius-l); padding: 1.8rem 2rem;
-    }
-    .decisions-box h2 {
-      font-family: 'Source Serif 4', Georgia, serif;
-      font-weight: 600; font-size: 1.3rem; color: var(--vert); margin-bottom: 1rem;
-    }
-    .decisions-box ol { list-style: none; counter-reset: d; display: flex; flex-direction: column; gap: .8rem; }
-    .decisions-box li {
-      counter-increment: d; display: flex; gap: .9rem; align-items: flex-start;
-      background: var(--blanc); border: 1px solid var(--vert-xl);
-      border-radius: var(--radius); padding: .9rem 1rem;
-      font-size: .93rem; line-height: 1.6; color: var(--gris-700);
-    }
-    .decisions-box li::before {
-      content: counter(d); flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%;
-      background: var(--vert); color: var(--blanc); font-weight: 700; font-size: .85rem;
-      display: flex; align-items: center; justify-content: center;
-    }
-    .decisions-box li strong { color: var(--gris-900); }
-    .decisions-note { font-size: .85rem; color: var(--gris-500); margin-top: 1.1rem; line-height: 1.6; }
-    .decisions-note a { color: var(--vert); text-decoration: underline; }
-
-    /* ── Footer ───────────────────────────────────────────────────── */
-    footer {
-      background: var(--vert); color: rgba(255,255,255,.7);
-      text-align: center; padding: 1.8rem; font-size: .82rem;
-    }
-    footer a { color: rgba(255,255,255,.9); text-decoration: underline; }
-    footer strong { color: var(--blanc); }
-
     /* ── Responsive ───────────────────────────────────────────────── */
     @media (max-width: 700px) {
-      .chaine-grid { flex-wrap: wrap; }
-      .chaine-fleche { display: none; }
-      .chaine-etape { flex: 1 1 100%; }
     }
     @media (max-width: 600px) {
-      .nav-links { display: none; }
+      .nav-links { display: flex; overflow-x: auto; white-space: nowrap; gap: 1rem; font-size: .8rem; max-width: 62vw; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+      .nav-links::-webkit-scrollbar { display: none; }
       .hero { padding: 3.5rem 1.2rem 3rem; }
-      .message, .chaine, .etapes, .decisions { padding-left: 1.2rem; padding-right: 1.2rem; }
+      .message, .etapes, .decisions { padding-left: 1.2rem; padding-right: 1.2rem; }
       .etape-top, .etape-body, .etape-footer { padding-left: 1.2rem; padding-right: 1.2rem; }
       .etape-footer { flex-direction: column; align-items: flex-start; }
       .decisions-box { padding: 1.4rem 1.2rem; }
@@ -275,18 +183,6 @@
     .docs h2 { font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 1.3rem; color: var(--vert); margin-bottom: 1rem; }
     @media (max-width: 600px) { .flux, .docs { padding-left: 1.2rem; padding-right: 1.2rem; } .flux-box { overflow-x: auto; } .flux-box svg { min-width: 620px; } }
 
-    /* ── Souveraineté engrais ─────────────────────────────────────── */
-    .souv { max-width: 860px; margin: 0 auto 2.5rem; padding: 0 2rem; scroll-margin-top: 80px; }
-    .souv-box { background: #FBF7EA; border: 1px solid #EBDDB0; border-top: 5px solid #8A6D1F; border-radius: var(--radius-l); padding: 1.6rem 1.8rem; }
-    .souv-box h2 { font-family: 'Source Serif 4', Georgia, serif; font-weight: 600; font-size: 1.3rem; color: var(--gris-900); margin-bottom: .3rem; }
-    .souv-eyebrow { font-size: .74rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #8A6D1F; margin-bottom: .3rem; }
-    .souv-box p { font-size: .95rem; line-height: 1.7; margin: .7rem 0; }
-    .souv-box strong { color: var(--gris-900); }
-    .souv-table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .88rem; background: #fff; }
-    .souv-table th, .souv-table td { border: 1px solid #EBDDB0; padding: .55rem .7rem; text-align: left; vertical-align: top; line-height: 1.5; }
-    .souv-table th { background: #F3EBD0; color: var(--gris-900); font-weight: 600; }
-    .souv-note { font-size: .82rem !important; color: var(--gris-500); }
-    @media (max-width: 600px) { .souv { padding-left: 1.2rem; padding-right: 1.2rem; } .souv-box { padding: 1.3rem 1.1rem; overflow-x: auto; } }
   </style>
 </head>
 <body>
@@ -308,7 +204,7 @@
 
 <section class="hero">
   <div class="hero-inner">
-    <div class="hero-eyebrow">Programme Résilience 2045 &mdash; Adaptation &mdash; novembre 2026</div>
+    <div class="hero-eyebrow">Programme Résilience 2045 &mdash; Adaptation &mdash; mis à jour le 30 novembre 2026</div>
     <h1>Protéger le présent :<br>canicules, manque d'eau, pluies diluviennes</h1>
     <p class="hero-sub">Les études Résilience préparent le futur : retirer du CO₂, produire une énergie stockable, restaurer les sols. Mais le climat a déjà changé. Cette rubrique rassemble les solutions qui protègent dès maintenant les logements, les villes, les campagnes et les territoires, en les jugeant sur leur conception, leur entretien et leur coût réel.</p>
   </div>
@@ -324,7 +220,7 @@
 <section class="message" style="margin-top:1.5rem">
   <div style="background:var(--gris-100);border:1px solid var(--gris-200);border-radius:var(--radius);padding:1.3rem 1.6rem">
     <p style="font-size:.95rem;line-height:1.75;color:var(--gris-700)"><strong style="color:var(--gris-900)">Ce que rassemble cette rubrique.</strong> Une note générale destinée aux décideurs, puis des fiches territoriales qui appliquent ses principes à des territoires réels. Chaque fiche distingue les données publiées, les calculs et hypothèses, et les propositions ; elle ne remplace pas une étude de terrain ou une modélisation hydraulique, mais elle pose les ordres de grandeur avant d'engager des dépenses.</p>
-    <p style="font-size:.95rem;line-height:1.75;color:var(--gris-700);margin-top:.7rem">Les territoires ont été choisis pour leurs différences : une plaine basse qui doit évacuer l'eau, un plateau agricole qui doit la retenir, un département méditerranéen qui en manque durablement, puis deux départements où crues éclair, sécheresse et incendies se combinent : le Gard, où la crue cévenole domine, et le Var, où l'habitat diffus en forêt organise tous les risques. Les réponses ne sont pas les mêmes, mais le principe est commun : agir à l'échelle du bassin versant, associer ouvrages, pratiques agricoles, financement et entretien dans la durée.</p>
+    <p style="font-size:.95rem;line-height:1.75;color:var(--gris-700);margin-top:.7rem">Les territoires ont été choisis pour la diversité des situations rencontrées : une plaine basse qui doit évacuer l'eau, un plateau agricole qui doit ralentir son ruissellement, un département méditerranéen confronté à un manque durable d'eau, puis deux départements où crues éclair, sécheresse et incendies se combinent. Dans le Gard, le risque de crue cévenole domine ; dans le Var, l'habitat diffus au contact de la forêt rend l'urbanisme particulièrement déterminant. Les réponses ne sont pas les mêmes, mais le principe est commun : agir à l'échelle du bassin versant, associer ouvrages, pratiques agricoles, financement et entretien dans la durée.</p>
   </div>
 </section>
 
@@ -387,7 +283,7 @@
       <ul>
         <li><strong>Pas de solution unique</strong> : additionner économies, réutilisation des eaux usées, recharge des nappes et partage, et garder le transfert d'eau du Rhône et le dessalement pour ce qui ne peut pas être couvert autrement, jugés sur leur coût complet.</li>
         <li><strong>Mesurer avant de partager</strong> : forages non déclarés, fuites, gestionnaires morcelés ; on ne peut pas partager une ressource qu'on ne mesure pas.</li>
-        <li><strong>Sécheresse, tourisme et incendies</strong> : le pic estival tombe au plus bas des ressources, et les terres abandonnées faute d'eau peuvent devenir combustibles.</li>
+        <li><strong>Sécheresse, tourisme et incendies</strong> : le pic estival tombe au plus bas des ressources, et l'abandon de certaines terres agricoles faute d'eau peut modifier les continuités de végétation et accroître localement la vulnérabilité aux incendies, selon leur entretien et leur évolution.</li>
       </ul></div>
     <div class="etape-footer"><div class="liens">Lire : <a href="Fiche_Pyrenees_Orientales_Manque_Eau.pdf" target="_blank" rel="noopener">la fiche complète (PDF)</a> · <a href="zone-pyrenees-orientales.html">Démonstrateur Pyrénées-Orientales</a></div></div>
   </article>
@@ -416,7 +312,7 @@
       <p>La forêt couvre environ 71 % du Var et touche directement les zones habitées. Grands feux (Gonfaron 2021, Gros Bessillon 2026), crues éclair urbaines (Draguignan 2010 : 23 morts et 2 disparus) et communes privées d'eau : en 2023, le pays de Fayence a suspendu les permis de construire pour cinq ans.</p>
       <ul>
         <li><strong>L'urbanisme devient un levier d'adaptation</strong> : le Conseil d'État a confirmé en décembre 2025 qu'un permis peut être refusé lorsque le projet compromettrait l'eau potable. C'est une méthode de décision, non une interdiction générale.</li>
-        <li><strong>Débroussaillement mesuré et coupures agricoles vivantes</strong> : les plaines cultivées ont arrêté les grands feux de 1979 et 2003 dans les Maures.</li>
+        <li><strong>Débroussaillement mesuré et coupures agricoles vivantes</strong> : les plaines cultivées ont joué un rôle de coupure lors des grands feux de 1979 et 2003 dans les Maures.</li>
         <li><strong>Le Verdon, ressource stockée mais partagée</strong> : priorité à l'eau potable des communes les plus vulnérables, et des bilans dimensionnés sur la pointe touristique de l'été.</li>
       </ul></div>
     <div class="etape-footer"><div class="liens">Lire : <a href="Fiche_Var_Incendies_Crues_Eau_Verdon.pdf" target="_blank" rel="noopener">la fiche complète (PDF, 7 p.)</a></div></div>
@@ -454,7 +350,7 @@
 
 <section class="message" style="margin:0 auto 3rem">
   <div class="message-box">
-    <p><strong>Aucune de ces orientations ne demande de technologie nouvelle.</strong> Elles demandent des choix cohérents, pris tôt, tenus dans la durée, et une solidarité entre l'amont qui retient l'eau et l'aval qui en est protégé.</p>
+    <p><strong>Aucune de ces orientations ne dépend d'une rupture technologique.</strong> Les solutions sont largement connues ; leur efficacité dépend d'abord de choix cohérents, pris tôt, financés et entretenus dans la durée, et d'une solidarité entre l'amont qui retient l'eau et l'aval qui en est protégé.</p>
   </div>
 </section>
 
