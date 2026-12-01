@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Le miscanthus dans Résilience 2045 — Culture de transition · Boucle territoriale</title>
+<meta name="description" content="Le miscanthus dans le Programme Résilience 2045 : culture de transition sur friches et terres en déprise, revenu contractualisé avec une unité de pyrogazéification locale, biochar et CO₂ biogénique stocké, prévention des incendies.">
+<link rel="canonical" href="https://resilience2045.fr/miscanthus-resilience.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --noir:#0a0f0d;--foret:#0d1f17;--vert-vif:#52b788;--vert-clair:#95d5b2;
+  --ambre:#e9c46a;--rouge:#c0392b;--rouge-light:#fadbd8;
+  --bleu:#2980b9;--blanc:#f0f4f1;--gris:#8a9e93;
+  --serif:'Cormorant Garamond',Georgia,serif;--sans:'Jost',sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--noir);color:var(--blanc);font-family:var(--sans);font-weight:300;line-height:1.7;overflow-x:hidden}
+
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:.9rem 2.5rem;background:rgba(10,15,13,.95);backdrop-filter:blur(12px);border-bottom:1px solid rgba(82,183,136,.12)}
+.nav-logo{font-family:var(--serif);font-size:1.15rem;font-weight:600;color:var(--vert-vif);text-decoration:none}
+.nav-back{font-size:.72rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--gris);text-decoration:none;transition:color .3s}.nav-back:hover{color:var(--vert-vif)}
+.nav-tag{font-size:.66rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--gris);border:1px solid rgba(82,183,136,.2);padding:.25rem .75rem}
+
+/* HERO */
+#hero{min-height:78vh;display:flex;align-items:center;padding:8rem 3rem 5rem;position:relative;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 35% 50%,rgba(29,90,54,.35) 0%,transparent 70%),linear-gradient(135deg,#0a0f0d 0%,#0d1f17 50%,#060e09 100%)}
+.hero-grid{position:absolute;inset:0;opacity:.04;background-image:linear-gradient(var(--vert-vif) 1px,transparent 1px),linear-gradient(90deg,var(--vert-vif) 1px,transparent 1px);background-size:55px 55px}
+.hero-content{position:relative;z-index:2;max-width:900px}
+.stag{font-size:.68rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--vert-vif);margin-bottom:.7rem}
+h1{font-family:var(--serif);font-size:clamp(2.2rem,5vw,3.8rem);font-weight:300;line-height:1.08;margin-bottom:1.2rem}
+h1 em{font-style:italic;color:var(--vert-vif)}
+.lead{font-size:.97rem;color:rgba(240,244,241,.7);max-width:720px;line-height:1.85;margin-bottom:2rem}
+.kpi-row{display:flex;gap:2.5rem;margin-top:2rem;flex-wrap:wrap}
+.kpi{border-left:2px solid var(--vert-vif);padding-left:1rem}
+.kpi.a{border-color:var(--ambre)}
+.kpi-num{font-family:var(--serif);font-size:1.8rem;color:var(--vert-vif);line-height:1}
+.kpi.a .kpi-num{color:var(--ambre)}
+.kpi-lbl{font-size:.68rem;color:var(--gris);text-transform:uppercase;letter-spacing:.1em;margin-top:.2rem}
+.btn{display:inline-block;padding:.72rem 1.6rem;font-family:var(--sans);font-size:.76rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;transition:all .3s}
+.btn-primary{background:var(--vert-vif);color:var(--noir)}.btn-primary:hover{background:var(--vert-clair);transform:translateY(-2px)}
+.btn-outline{background:transparent;color:var(--blanc);border:1px solid rgba(240,244,241,.28)}.btn-outline:hover{border-color:var(--vert-vif);color:var(--vert-vif)}
+
+/* SECTIONS */
+section{padding:5rem 3rem}
+.container{max-width:1100px;margin:0 auto}
+.section-dark{background:var(--foret)}
+.section-darker{background:#080f0b}
+h2{font-family:var(--serif);font-size:clamp(1.6rem,3vw,2.4rem);font-weight:300;line-height:1.15;margin-bottom:1rem}
+h2 em{font-style:italic;color:var(--vert-vif)}
+h3{font-family:var(--serif);font-size:1.2rem;font-weight:600;margin-bottom:.6rem}
+p{font-size:.9rem;color:rgba(240,244,241,.72);line-height:1.85}
+.sec-tag{font-size:.66rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--vert-vif);margin-bottom:.6rem}
+
+/* ENCART PRÉALABLE — BLEU */
+.prereq{border:1px solid rgba(41,128,185,.4);border-left:4px solid var(--bleu);background:rgba(41,128,185,.08);padding:2rem 2.4rem;margin-bottom:2.5rem}
+.prereq h3{color:#7EC8E3;font-size:1.05rem;margin-bottom:1rem}
+.prereq ol{padding-left:1.2rem}
+.prereq ol li{font-size:.88rem;color:rgba(240,244,241,.75);line-height:1.8;margin-bottom:.6rem}
+.prereq ol li strong{color:#7EC8E3}
+
+/* FONCTIONS GRID */
+.fonctions-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem;margin-top:1.8rem}
+.fonction-card{padding:1.4rem 1.6rem;border:1px solid rgba(82,183,136,.18);background:rgba(13,31,23,.6)}
+.fonction-icon{font-size:1.5rem;margin-bottom:.5rem}
+.fonction-card h4{font-family:var(--serif);font-size:.95rem;color:var(--vert-clair);margin-bottom:.4rem}
+.fonction-card p{font-size:.78rem;color:rgba(240,244,241,.55);line-height:1.6}
+
+/* ENCARTS */
+.encart-vert{padding:1.8rem 2.2rem;border:1px solid rgba(82,183,136,.25);border-left:4px solid var(--vert-vif);background:rgba(29,58,40,.25);margin:1.8rem 0}
+.encart-vert h3{color:var(--vert-vif);margin-bottom:.7rem;font-size:1rem}
+.encart-vert p{font-size:.87rem}
+.encart-ambre{padding:1.8rem 2.2rem;border:1px solid rgba(233,196,106,.3);border-left:4px solid var(--ambre);background:rgba(233,196,106,.06);margin:1.8rem 0}
+.encart-ambre h3{color:var(--ambre);margin-bottom:.7rem;font-size:1rem}
+.encart-ambre p{font-size:.87rem}
+.encart-rouge{padding:1.8rem 2.2rem;border:1px solid rgba(192,57,43,.4);border-left:4px solid var(--rouge);background:rgba(192,57,43,.08);margin:1.8rem 0}
+.encart-rouge h3{color:#f1948a;margin-bottom:.7rem;font-size:1rem}
+.encart-rouge p{font-size:.87rem}
+.encart-rouge ul{padding-left:1.2rem;margin-top:.6rem}
+.encart-rouge ul li{font-size:.85rem;color:rgba(240,244,241,.68);line-height:1.75;margin-bottom:.4rem}
+
+/* ALERTE */
+.alerte{display:flex;gap:1rem;align-items:flex-start;padding:1.2rem 1.6rem;background:rgba(192,57,43,.1);border:1px solid rgba(192,57,43,.3);margin:1.4rem 0}
+.alerte-icon{font-size:1.2rem;flex-shrink:0;margin-top:.1rem}
+.alerte p{font-size:.83rem;color:rgba(240,244,241,.7);line-height:1.75}
+.alerte p strong{color:#f1948a}
+
+/* REMARQUE */
+.remarque{display:flex;gap:.8rem;align-items:flex-start;padding:1rem 1.4rem;background:rgba(41,128,185,.08);border-left:3px solid var(--bleu);margin:1.2rem 0}
+.remarque p{font-size:.82rem;color:rgba(240,244,241,.65);line-height:1.75;font-style:italic}
+
+/* BULLETS */
+.bullets{list-style:none;margin:1rem 0}
+.bullets li{display:flex;gap:.8rem;align-items:flex-start;font-size:.87rem;color:rgba(240,244,241,.68);line-height:1.7;margin-bottom:.5rem;padding-bottom:.5rem;border-bottom:1px solid rgba(82,183,136,.07)}
+.bullets li:last-child{border-bottom:none}
+.bullets li::before{content:'▸';color:var(--vert-vif);font-size:.8rem;margin-top:.25rem;flex-shrink:0}
+
+/* BOUCLE TERRITORIALE */
+.boucle{border:1px solid rgba(82,183,136,.2);background:rgba(13,31,23,.7);padding:2.5rem;margin:2rem 0}
+.boucle-title{font-family:var(--serif);font-size:.8rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--vert-vif);margin-bottom:1.8rem;text-align:center}
+.boucle-steps{display:flex;flex-direction:column;gap:0;align-items:stretch;max-width:700px;margin:0 auto}
+.boucle-step{padding:1rem 1.4rem;border:1px solid rgba(82,183,136,.18);background:rgba(29,58,40,.3)}
+.boucle-step.start,.boucle-step.end{background:rgba(29,58,40,.6);border-color:rgba(82,183,136,.4)}
+.boucle-step p{font-size:.85rem;color:rgba(240,244,241,.78);line-height:1.6;margin:0}
+.boucle-step.start p,.boucle-step.end p{color:var(--vert-clair);font-weight:500}
+.boucle-arrow{text-align:center;color:var(--vert-vif);font-size:1.3rem;padding:.3rem 0;opacity:.7}
+
+/* TRAJECTOIRE */
+.traj-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.2rem;margin-top:1.8rem}
+.traj-card{padding:1.6rem;border:1px solid rgba(82,183,136,.14);background:rgba(10,15,13,.55);position:relative}
+.traj-period{font-size:.72rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--ambre);margin-bottom:.6rem}
+.traj-card h3{font-family:var(--serif);font-size:1.05rem;color:var(--vert-clair);margin-bottom:.7rem}
+.traj-card p{font-size:.82rem;line-height:1.7}
+.ciblage-grid{grid-template-columns:1fr 1fr}
+
+/* MULTIFONCTIONNALITÉ */
+.multi-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:rgba(82,183,136,.15);margin:1.8rem 0;border:1px solid rgba(82,183,136,.15)}
+.multi-cell{background:rgba(13,31,23,.8);padding:1.2rem 1.4rem}
+.multi-cell h4{font-family:var(--serif);font-size:.88rem;color:var(--vert-clair);margin-bottom:.3rem}
+.multi-cell span{font-size:.72rem;color:rgba(82,183,136,.6);font-style:italic}
+.multi-bottom{grid-column:1/-1;background:rgba(29,58,40,.5);text-align:center;padding:1rem}
+.multi-bottom p{font-size:.9rem;color:var(--vert-clair);font-family:var(--serif);margin:0}
+
+/* CONCLUSION */
+.concl-box{margin-top:2rem;padding:2.2rem 2.6rem;border:1px solid rgba(82,183,136,.22);border-left:4px solid var(--vert-vif);background:rgba(29,58,40,.2)}
+.concl-box h3{font-family:var(--serif);font-size:1.3rem;color:var(--vert-vif);margin-bottom:.9rem}
+.concl-box p{font-size:.9rem;color:rgba(240,244,241,.72);line-height:1.9}
+.concl-box p + p{margin-top:.8rem}
+
+/* DOC CTA */
+.doc-cta{display:flex;align-items:center;gap:2rem;padding:1.8rem 2rem;border:1px solid rgba(82,183,136,.2);background:rgba(13,31,23,.5);margin-top:2.5rem;flex-wrap:wrap}
+.doc-icon{font-size:2.2rem;flex-shrink:0}
+.doc-info strong{display:block;font-family:var(--serif);font-size:1.05rem;color:var(--blanc);margin-bottom:.3rem}
+.doc-info span{font-size:.78rem;color:var(--gris)}
+
+/* TABLEAUX HECTARE */
+.ha-wrap{overflow-x:auto;margin:1.4rem 0 .6rem}
+.ha-table{width:100%;border-collapse:collapse;font-size:.82rem;min-width:620px}
+.ha-table th{background:rgba(82,183,136,.18);color:var(--vert-clair);font-weight:500;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;padding:.7rem .8rem;text-align:center;border-bottom:1px solid rgba(82,183,136,.3)}
+.ha-table th:first-child{text-align:left}
+.ha-table td{padding:.6rem .8rem;border-bottom:1px solid rgba(82,183,136,.08);color:rgba(240,244,241,.72);text-align:center}
+.ha-table td:first-child{text-align:left;color:rgba(240,244,241,.85)}
+.ha-table tr.res td{background:rgba(29,58,40,.45);color:var(--vert-clair);font-weight:500}
+.ha-note{font-size:.75rem;color:var(--gris);font-style:italic;line-height:1.6}
+.cond-list{list-style:none;counter-reset:c;margin-top:.4rem}
+.cond-list li{counter-increment:c;font-size:.86rem;color:rgba(240,244,241,.72);line-height:1.75;margin-bottom:.55rem;padding-left:1.8rem;position:relative}
+.cond-list li::before{content:counter(c);position:absolute;left:0;top:.05rem;width:1.25rem;height:1.25rem;border:1px solid var(--vert-vif);color:var(--vert-vif);font-size:.7rem;display:flex;align-items:center;justify-content:center}
+.cond-list li strong{color:var(--vert-clair);font-weight:500}
+
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+.reveal.visible{opacity:1;transform:none}
+
+footer{background:#050a07;padding:2rem 3rem;text-align:center;border-top:1px solid rgba(82,183,136,.08)}
+.footer-logo{font-family:var(--serif);font-size:1.4rem;font-weight:300;color:var(--vert-vif);margin-bottom:.3rem}
+footer p{font-size:.75rem;color:var(--gris);max-width:600px;margin:.3rem auto}
+
+@media(max-width:700px){
+  nav{padding:.85rem 1.3rem}
+  section{padding:3.5rem 1.4rem}
+  .multi-grid{grid-template-columns:1fr}
+  .traj-grid,.ciblage-grid{grid-template-columns:1fr}
+  .kpi-row{gap:1.5rem}
+  .doc-cta{flex-direction:column;align-items:flex-start}
+}
+</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1J0GBHR98B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-1J0GBHR98B');</script>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo">Résilience 2045</a>
+  <span class="nav-tag">Forêts · Territoires · Biomasse</span>
+  <a href="/" class="nav-back">← Accueil</a>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content reveal">
+    <div class="stag">Programme Résilience 2045 · Biomasse & Territoires</div>
+    <h1>Le miscanthus<br>dans le modèle <em>Résilience</em></h1>
+    <p class="lead">Culture de transition, financement sylvicole, stabilisation de la biomasse, boucle territoriale intégrée. Dans le cadre du Programme Résilience 2045 — et uniquement dans ce cadre — le miscanthus transforme une période de transition en une période économiquement productive et protectrice. Il dispose aussi, dès aujourd'hui, d'un débouché qui n'attend pas les unités de pyrogazéification : <a href="#litiere" style="color:var(--vert-vif)">la litière d'élevage, là où la paille manque</a>.</p>
+    <div class="kpi-row">
+      <div class="kpi"><div class="kpi-num">300–500 €</div><div class="kpi-lbl">marge/ha/an à vérifier sur pilotes</div></div>
+      <div class="kpi"><div class="kpi-num">~7,2 t</div><div class="kpi-lbl">CO₂eq/ha/an — potentiel théorique biochar</div></div>
+      <div class="kpi a"><div class="kpi-num">15–20 ans</div><div class="kpi-lbl">cycle agronomique — option, non trajectoire irréversible</div></div>
+      <div class="kpi"><div class="kpi-num">8 fonctions</div><div class="kpi-lbl">combinées dans le cadre Résilience</div></div>
+      <div class="kpi a"><div class="kpi-num">~2×</div><div class="kpi-lbl">pouvoir absorbant de la paille — litière d'élevage</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONDITION PRÉALABLE -->
+<section class="section-darker">
+  <div class="container">
+    <div class="prereq reveal">
+      <h3>⚠ Condition préalable — Ce document s'inscrit exclusivement dans le cadre du Programme Résilience 2045</h3>
+      <ol>
+        <li><strong>Une valorisation locale assurée</strong> — l'unité de pyrogazéification est implantée à proximité, le débouché est contractualisé sur longue durée. Sans cette valorisation locale contractualisée, le miscanthus redevient une culture énergétique ordinaire, soumise à l'incertitude des marchés et des coûts logistiques.</li>
+        <li><strong>Une gestion conforme aux préconisations Résilience</strong> — calendrier de récolte, rotation des parcelles, suivi agronomique, bilan carbone effectif vérifié par les démonstrateurs.</li>
+        <li><strong>Des coupures entretenues imposées dès la conception</strong> — des coupures de largeur définie en coordination avec les services DFCI isolent chaque parcelle de miscanthus de ses voisines. Ces coupures sont une condition non négociable, non un accessoire optionnel. Leur entretien régulier fait partie du cahier des charges du contrat territorial Résilience.</li>
+      </ol>
+      <p style="margin-top:1rem;font-size:.8rem;color:rgba(240,244,241,.45);font-style:italic;">En dehors de ce cadre intégré, les observations de ce document ne valent pas.</p>
+      <p style="margin-top:.6rem;font-size:.82rem;color:rgba(240,244,241,.7);"><strong style="color:#7EC8E3;">Une exception, qui ouvre la voie :</strong> la litière d'élevage (§ 7quater) est un débouché qui existe déjà, hors pyrogazéification. Elle permet d'implanter des surfaces dès maintenant, qui rejoindront ensuite la chaîne Résilience par le méthaniseur puis par livraison directe aux unités.</p>
+    </div>
+  </div>
+</section>
+
+<!-- LE PROBLÈME -->
+<section>
+  <div class="container">
+    <div class="sec-tag reveal">1 — Le problème</div>
+    <h2 class="reveal">Financer le temps <em>de la transition</em></h2>
+    <p class="reveal">Les incendies majeurs, les sécheresses répétées et l'évolution des conditions climatiques mettent en évidence un verrou structurel commun à la forêt et à l'agriculture : comment financer la période de transition entre un territoire devenu plus vulnérable et le territoire résilient que l'on souhaite reconstruire ?</p>
+    <p class="reveal" style="margin-top:.8rem;">Une forêt détruite par un incendie peut nécessiter plusieurs décennies avant de retrouver un fonctionnement écologique et économique complet. Des terres agricoles peuvent devenir progressivement moins adaptées aux cultures historiques. Dans les deux cas, la difficulté est économique et temporelle — il faut financer simultanément :</p>
+    <ul class="bullets reveal" style="margin-top:1.2rem;">
+      <li>l'entretien des terres et la prévention des incendies ;</li>
+      <li>la reconstruction forestière et la protection des jeunes peuplements ;</li>
+      <li>la reconversion agricole et l'adaptation aux nouvelles conditions climatiques ;</li>
+      <li>la production de biomasse et les investissements de transformation.</li>
+    </ul>
+    <div class="encart-vert reveal">
+      <h3>La réponse Résilience</h3>
+      <p>Résilience propose d'utiliser le miscanthus comme l'un des instruments permettant de financer cette période de transition. L'objectif n'est pas d'en faire une monoculture généralisée, mais de l'intégrer dans une mosaïque territoriale — là où ses caractéristiques agronomiques, économiques et énergétiques sont pertinentes, et là où l'unité de pyrogazéification locale assure un débouché contractualisé.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 7 FONCTIONS -->
+<section class="section-dark">
+  <div class="container">
+    <div class="sec-tag reveal">2 — Multifonctionnalité</div>
+    <h2 class="reveal">Huit fonctions <em>combinées</em><br>dans le cadre Résilience</h2>
+    <p class="reveal">Le miscanthus tel que décrit ici n'est pertinent que parce qu'il s'inscrit dans une chaîne de valorisation complète et locale. Sans l'unité de pyrogazéification et sans le contrat pluriannuel, les calculs économiques présentés ne s'appliquent pas.</p>
+    <div class="fonctions-grid reveal">
+      <div class="fonction-card">
+        <div class="fonction-icon">🌾</div>
+        <h4>Revenu agricole stable</h4>
+        <p>Contractualisé avec l'unité Résilience, indépendant de la volatilité des marchés</p>
+      </div>
+      <div class="fonction-card">
+        <div class="fonction-icon">🏭</div>
+        <h4>Biomasse locale assurée</h4>
+        <p>Débouché garanti — faible humidité, composition homogène, granulométrie maîtrisable</p>
+      </div>
+      <div class="fonction-card">
+        <div class="fonction-icon">🌲</div>
+        <h4>Financement sylvicole</h4>
+        <p>Revenu pendant le creux entre incendie et reconstitution forestière (20–40 ans)</p>
+      </div>
+      <div class="fonction-card">
+        <div class="fonction-icon">🔄</div>
+        <h4>Reconversion agricole</h4>
+        <p>Culture de transition sur terres fragilisées par le déficit hydrique ou le changement climatique</p>
+      </div>
+      <div class="fonction-card">
+        <div class="fonction-icon">🔥</div>
+        <h4>Gestion du risque incendie</h4>
+        <p>Sous conditions strictes d'implantation et de coupures entretenues — non intrinsèquement coupe-feu</p>
+      </div>
+      <div class="fonction-card">
+        <div class="fonction-icon">🌍</div>
+        <h4>Séquestration carbone</h4>
+        <p>~7,2 t CO₂eq/ha/an via biochar restitué au sol — potentiel théorique à vérifier sur pilotes — auxquelles s'ajoute le CO₂ biogénique stocké</p>
+      </div>
+      <div class="fonction-card">
+        <div class="fonction-icon">🐄</div>
+        <h4>Litière d'élevage</h4>
+        <p>Remplace la paille qui manque, avec un pouvoir absorbant ~2 fois supérieur ; premier débouché, avant les unités de pyrogazéification (§ 7quater)</p>
+      </div>
+      <div class="fonction-card">
+        <div class="fonction-icon">🤝</div>
+        <h4>Entretien territorial autofinancé</h4>
+        <p>L'unité Résilience comme opérateur de service d'entretien du territoire — financé par la vente d'énergie et de biochar</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVENU & IMPLANTATION -->
+<section>
+  <div class="container">
+    <div class="sec-tag reveal">3 — Économie</div>
+    <h2 class="reveal">Un revenu pendant la <em>reconstruction</em></h2>
+    <p class="reveal">Dans les conditions adaptées, le miscanthus peut entrer en production dès les premières années suivant son implantation. Le modèle économique retenu dans les démonstrateurs Résilience vise une marge de l'ordre de 300 à 500 €/ha/an à maturité de production.</p>
+    <div class="remarque reveal"><p>Ces valeurs constituent des hypothèses économiques de travail à vérifier par les démonstrateurs territoriaux Résilience — non des résultats acquis. Elles ne s'appliquent que dans le cadre d'un débouché contractualisé avec l'unité de pyrogazéification locale.</p></div>
+
+    <div class="encart-ambre reveal">
+      <h3>⚡ Point de vigilance — financement de l'implantation</h3>
+      <p>Une plantation de miscanthus représente un coût d'implantation de l'ordre de 3 000 à 3 500 €/ha, remise en état de la parcelle comprise (§ 7ter), avec une période de 2 à 3 ans avant la première récolte commerciale. Sans mécanisme de financement de l'implantation, même une marge de 400 €/ha/an reste inaccessible pour un agriculteur en difficulté. Les démonstrateurs Résilience devront tester les mécanismes adaptés : PCAE, aides régionales, avances de la coopérative-opérateur ou préfinancement via les contrats de long terme avec l'unité. Le débouché litière (§ 7quater), déjà rémunérateur, peut aussi financer l'implantation avant que les unités existent.</p>
+    </div>
+
+    <div class="sec-tag reveal" style="margin-top:2.5rem;">4 — Reconstruction forestière</div>
+    <h2 class="reveal">La culture <em>relais</em> après incendie</h2>
+    <p class="reveal">Après un incendie majeur, la reconstitution d'une forêt représente des dépenses pendant de nombreuses années alors que les recettes forestières sont très éloignées dans le temps. Le miscanthus — valorisé dans le cadre Résilience — contribue à résoudre ce décalage temporel en finançant les travaux sylvicoles pendant la phase de reconstruction.</p>
+    <p class="reveal" style="margin-top:.8rem;">À l'issue de son cycle de 15–20 ans, l'exploitant conserve la liberté de reconvertir la parcelle — le sol ayant été régénéré par la litière et le biochar — ou de renouveler la culture selon les besoins du territoire. C'est une <em>option de transition</em>, non une trajectoire irréversible.</p>
+  </div>
+</section>
+
+<!-- INCENDIES -->
+<section class="section-dark">
+  <div class="container">
+    <div class="sec-tag reveal">6 — Risque incendie</div>
+    <h2 class="reveal">Conditions strictes <em>d'implantation</em> Résilience</h2>
+
+    <div class="encart-rouge reveal">
+      <h3>Principe non négociable — coupures obligatoires dès la conception</h3>
+      <p>Chaque parcelle de miscanthus implantée dans le cadre du Programme Résilience doit être isolée de ses voisines — forêt, garrigues, autres plantations, habitations — par des coupures entretenues dont la largeur et les modalités sont définies en coordination avec les services DFCI locaux <strong>avant toute implantation</strong>.</p>
+      <ul>
+        <li>Les coupures ne sont pas un accessoire optionnel — elles sont une condition d'implantation.</li>
+        <li>Leur entretien régulier fait partie du cahier des charges du contrat territorial Résilience.</li>
+        <li>Leur absence transforme une parcelle de miscanthus en charge combustible dangereuse.</li>
+      </ul>
+    </div>
+
+    <p class="reveal">Une parcelle de miscanthus régulièrement récoltée, correctement isolée et intégrée dans une mosaïque gérée, peut contribuer à la stratégie de prévention incendie :</p>
+    <ul class="bullets reveal">
+      <li>interruption de la continuité des combustibles entre les peuplements voisins ;</li>
+      <li>création d'interfaces actives entre forêt et espace agricole ;</li>
+      <li>facilitation de l'accès des moyens de surveillance et d'intervention ;</li>
+      <li>organisation d'une mosaïque de végétation moins continue que la forêt non entretenue.</li>
+    </ul>
+
+    <div class="alerte reveal">
+      <div class="alerte-icon">⚠</div>
+      <p><strong>Le miscanthus sur pied, non récolté en période sèche, est une charge combustible sèche et fortement inflammable.</strong> Sans les coupures préconisées par Résilience, une parcelle peut propager un incendie au lieu de le ralentir. Le calendrier de récolte et la gestion des reliquats sont des paramètres critiques à définir avec le SDIS et la DFCI locale. Ces éléments sont intégrés au cahier des charges des démonstrateurs Résilience.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CIBLAGE TERRITORIAL -->
+<section class="section-darker">
+  <div class="container">
+    <div class="sec-tag reveal">7bis — Exemples territoriaux</div>
+    <h2 class="reveal">Un ciblage <em>sans préjudice alimentaire</em></h2>
+    <p class="reveal">L'absence de concurrence avec la production alimentaire n'est pas une propriété générale du miscanthus : c'est le résultat d'un ciblage parcellaire. Deux types de territoires, très différents, illustrent la démarche.</p>
+
+    <div class="traj-grid ciblage-grid reveal">
+      <div class="traj-card">
+        <div class="traj-period">Plaines du Centre</div>
+        <h3>Beauce et Champagne berrichonne</h3>
+        <p>Les terres profondes de Beauce comptent parmi les meilleures terres céréalières d'Europe. Y substituer du miscanthus en plein champ retirerait des surfaces à la production alimentaire. Le ciblage porte donc sur des niches où la culture ajoute un service sans rien retirer :</p>
+        <ul class="bullets" style="margin-top:.8rem;">
+          <li>les aires d'alimentation des captages d'eau potable : une fois installé, le miscanthus ne demande ni fertilisation azotée ni traitement, et protège les nappes des nitrates et des pesticides — un service rémunérable par les collectivités et les agences de l'eau ;</li>
+          <li>les sols superficiels et caillouteux de la Champagne berrichonne, aux rendements céréaliers faibles et irréguliers ;</li>
+          <li>les bandes le long des cours d'eau, les parcelles en pointe, enclavées ou mal desservies.</li>
+        </ul>
+      </div>
+      <div class="traj-card">
+        <div class="traj-period">Sud de Brive</div>
+        <h3>Lot et Aveyron</h3>
+        <p>Ces territoires connaissent une forte déprise agricole et de nombreuses parcelles s'enfrichent : sur ces terres abandonnées, le préjudice alimentaire est nul. La contrainte y est hydrique :</p>
+        <ul class="bullets" style="margin-top:.8rem;">
+          <li>sur les causses, les sols calcaires sont minces et les étés de plus en plus secs. L'année d'installation est la plus vulnérable — une sécheresse comparable à celle de 2022 peut compromettre une plantation — et les rendements y seront nettement inférieurs aux références : ils devront être mesurés par les démonstrateurs ;</li>
+          <li>le Ségala et les vallées, mieux arrosés et aux sols plus profonds, offrent des conditions plus favorables ;</li>
+          <li>les parcours d'élevage, ovins notamment, restent des surfaces alimentaires même lorsqu'ils paraissent pauvres : la cible est la friche, pas le parcours.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="remarque reveal"><p>Règle de ciblage Résilience : friches et terres en déprise, aires de captage, sols superficiels à faible rendement — et non les bonnes terres céréalières en plein champ ni les parcours d'élevage. Dans tous les cas, la récolte de fin d'hiver ne concurrence pas le calendrier des cultures alimentaires, et le revenu contractualisé apporte une diversification à l'exploitation.</p></div>
+    <div class="remarque reveal"><p>Troisième type de territoire, ouvert par la litière (§ 7quater) : les régions d'élevage (Normandie, Bretagne, Massif Central, Nouvelle-Aquitaine), où la paille manque et devient chère. L'éleveur implante quelques hectares sur ses parcelles les moins productives, près des bâtiments, pour sa propre litière ; le fumier rejoint le méthaniseur, puis la fraction solide la pyrogazéification. Le miscanthus n'y prend rien à l'alimentation : il remplace une paille achetée.</p></div>
+  </div>
+</section>
+
+<!-- 7TER — CE QUE RAPPORTE UN HECTARE -->
+<section>
+  <div class="container">
+    <div class="sec-tag reveal">7ter — Économie à l'hectare</div>
+    <h2 class="reveal">Ce que rapporte un hectare : <em>deux exploitations types</em></h2>
+    <p class="reveal">Toutes charges comptées — engrais, semences, traitements, mécanisation, main-d'œuvre, implantation — et en tenant compte de ce que le système Résilience valorise. Il ne s'agit pas de comparer une culture isolée à une autre : dans Résilience, l'hectare de blé et l'hectare de miscanthus alimentent tous deux l'unité de pyrogazéification, le premier par sa paille, le second par sa biomasse.</p>
+
+    <div class="encart-vert reveal">
+      <h3>Conditions à fixer au départ</h3>
+      <ol class="cond-list">
+        <li><strong>La place du miscanthus</strong> — endroits stratégiques : parcelles pauvres, superficielles ou mal exposées, bandes anti-ruissellement sur les pentes et en fonds de vallon, bords de cours d'eau, aires de captage, parcelles enclavées. Pas en plein champ sur les bonnes terres.</li>
+        <li><strong>La paille</strong> — la pyrogazéification valorise aussi les pailles : part exportée et retour du biochar et des cendres sur les parcelles d'origine.</li>
+        <li><strong>La valorisation des produits du site</strong> — le prix payé pour la paille et le miscanthus dépend de la valeur obtenue pour le biométhane, le CO₂ biogénique et le biochar ; il gagne à être indexé sur le biométhane.</li>
+        <li><strong>Le partage du carbone</strong> — part des crédits carbone du biochar reversée à l'exploitant, inscrite au contrat.</li>
+        <li><strong>Le financement de l'implantation</strong> — avance de l'unité, de la coopérative-opérateur ou aides publiques : sans cela, deux années presque sans recette bloquent l'engagement.</li>
+      </ol>
+    </div>
+
+    <h3 class="reveal" style="margin-top:2.2rem;color:var(--vert-clair)">Exemple 1 — Exploitation céréalière en Beauce</h3>
+    <p class="reveal" style="font-size:.84rem">Blé ~215 €/t à la ferme (234,50 €/t rendu Rouen, sept. 2026) · 80 q/ha sur bonne terre, 55 q/ha sur sol superficiel · charges complètes ~1 400 €/ha · paille vers le site ~25 €/t net. Miscanthus : implantation ~3 000 €/ha sur 20 ans, aucun azote, 1 à 2 h/ha de main-d'œuvre, biomasse payée 80 €/t rendue au site. Fermage et aides PAC, comparables, laissés de côté.</p>
+    <div class="ha-wrap reveal">
+      <table class="ha-table">
+        <thead><tr><th>€/ha/an</th><th>Blé bonne terre<br>80 q + paille</th><th>Miscanthus bonne terre<br>13,5 t MS</th><th>Blé sol superficiel<br>55 q + paille</th><th>Miscanthus sol superficiel<br>10 t MS</th></tr></thead>
+        <tbody>
+          <tr><td>Recettes</td><td>~1 795</td><td>~1 080</td><td>~1 235</td><td>~800</td></tr>
+          <tr><td>Charges complètes</td><td>~1 400</td><td>~730</td><td>~1 300</td><td>~680</td></tr>
+          <tr class="res"><td>Résultat — biomasse seule</td><td>~+400</td><td>~+350</td><td>~−70</td><td>~+120</td></tr>
+          <tr><td>Biomasse payée 100 €/t</td><td>—</td><td>~+620</td><td>—</td><td>~+320</td></tr>
+          <tr><td>Part carbone du biochar, si reversée</td><td>—</td><td>+170 à +510</td><td>—</td><td>+130 à +380</td></tr>
+          <tr><td>Service « eau » (aire de captage)</td><td>—</td><td>—</td><td>—</td><td>+150 à +300</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul class="bullets reveal">
+      <li>Sur bonne terre, le blé reste la référence ; sa paille, valorisée par la pyrogazéification, ajoute ~60 à 90 €/ha. Le miscanthus ne prend l'avantage qu'avec une part du carbone — d'où la règle : pas de miscanthus en plein champ sur les bonnes terres.</li>
+      <li>Sur sol superficiel, le blé perd de l'argent ; le miscanthus reste positif dès 80 €/t, nettement plus avec le carbone ou le service « eau ».</li>
+      <li>Pour 10 à 15 ha implantés sur les moins bonnes parcelles d'une exploitation de 150 ha : un revenu garanti 15 à 20 ans, indépendant du cours du blé (±300 €/ha d'une année à l'autre), une récolte de fin d'hiver, 4 fois moins de main-d'œuvre, aucun achat d'azote : une diversification de l'exploitation.</li>
+    </ul>
+
+    <h3 class="reveal" style="margin-top:2.2rem;color:var(--vert-clair)">Exemple 2 — Terres en reconversion, sans culture riche</h3>
+    <p class="reveal" style="font-size:.84rem">Friches et terres en déprise (sud de Brive, Lot, Aveyron), vignes arrachées, sols superficiels : la référence n'est plus le blé mais la friche, qui coûte à son propriétaire ~100 €/ha/an (broyage, débroussaillement obligatoire, taxe foncière). Miscanthus : implantation ~3 500 €/ha avec remise en état ; rendements prudents à mesurer — ~8 t MS/ha sur causse sec, ~11 t MS/ha en vallée ou sur ex-vigne ; biomasse payée 80 €/t.</p>
+    <div class="ha-wrap reveal">
+      <table class="ha-table">
+        <thead><tr><th>€/ha/an</th><th>Friche entretenue</th><th>Miscanthus causse sec<br>~8 t MS</th><th>Miscanthus vallée / ex-vigne<br>~11 t MS</th></tr></thead>
+        <tbody>
+          <tr><td>Recettes biomasse</td><td>0</td><td>~640</td><td>~880</td></tr>
+          <tr><td>Charges complètes</td><td>~100</td><td>~690</td><td>~735</td></tr>
+          <tr><td>Résultat — biomasse seule</td><td>~−100</td><td>~−50</td><td>~+145</td></tr>
+          <tr class="res"><td>Gain par rapport à la friche</td><td>—</td><td>~+50</td><td>~+245</td></tr>
+          <tr><td>Biomasse payée 100 €/t</td><td>—</td><td>~+110</td><td>~+365</td></tr>
+          <tr><td>Part carbone du biochar, si reversée</td><td>—</td><td>+100 à +300</td><td>+140 à +410</td></tr>
+          <tr><td>Contrat d'entretien territorial (§ 11)</td><td>—</td><td>selon contrat</td><td>selon contrat</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul class="bullets reveal">
+      <li>Sur ces terres, la biomasse seule n'atteint pas la marge visée de 300 à 500 €/ha/an : il faut y ajouter une part du carbone du biochar et, en zone à risque, le contrat d'entretien territorial — c'est ce que doivent vérifier les démonstrateurs.</li>
+      <li>Le préjudice alimentaire est nul : le gain se mesure par rapport à une friche qui coûte, avec en prime une réduction du risque incendie lorsque les coupures sont entretenues.</li>
+      <li>Le financement de l'implantation est décisif : l'exploitant d'une terre en déprise n'a en général pas la trésorerie pour avancer 3 500 €/ha et attendre deux ans.</li>
+    </ul>
+    <p class="ha-note reveal">Ordres de grandeur à vérifier par les démonstrateurs. Carbone : 0,16 à 0,47 t CO₂ par tonne de matière sèche (hypothèse prudente 8–13 Mt/an ou objectif de conception 20–23,5 Mt/an du Budget carbone V10.1), valorisé 80 €/t CO₂. Sources : Réussir (marché des céréales, sept. 2026 ; Arvalis 2025), Agreste (moisson 2026), Chambre d'agriculture d'Île-de-France (fiche filière miscanthus).</p>
+  </div>
+</section>
+
+<!-- 7QUATER — LITIÈRE D'ÉLEVAGE -->
+<section class="section-dark" id="litiere" style="scroll-margin-top:60px">
+  <div class="container">
+    <div class="sec-tag reveal">7quater — Un premier débouché</div>
+    <h2 class="reveal">La litière d'élevage : <em>une filière d'amorçage</em></h2>
+    <p class="reveal">Faute de paille en quantité suffisante, et devant la hausse de son prix, des éleveurs utilisent déjà le miscanthus comme litière (bovins, volailles, équins). Ce débouché existe aujourd'hui, sans attendre les unités de pyrogazéification — et il permet d'implanter dès maintenant des surfaces qui rejoindront ensuite la chaîne Résilience.</p>
+    <ul class="bullets reveal" style="margin-top:1.2rem;">
+      <li>Pouvoir absorbant d'environ 2 fois celui de la paille : ~500 kg de miscanthus remplacent ~1 t de paille (Chambres d'agriculture de Nouvelle-Aquitaine, ARPIDA Paille).</li>
+      <li>Intéressant dès que la paille dépasse ~90 €/t, pour un miscanthus vendu ~120 à 180 €/t hors transport.</li>
+      <li>En Normandie, une aire paillée de 150 bovins demande ~154 t de miscanthus par an au lieu de ~438 t de paille, soit ~12 ha de culture ; en Seine-Maritime, des producteurs vendent déjà l'essentiel de leur récolte comme litière.</li>
+      <li>Récolte sèche en fin d'hiver, comme pour la pyrogazéification : même calendrier, même matériel, même stockage.</li>
+    </ul>
+    <div class="boucle reveal">
+      <div class="boucle-title">Trois usages successifs de la même biomasse</div>
+      <div class="boucle-steps">
+        <div class="boucle-step start"><p>🐄 Litière à la ferme — absorbe mieux que la paille</p></div>
+        <div class="boucle-arrow">↓</div>
+        <div class="boucle-step"><p>⚗ Méthaniseur — la fraction dégradable donne CH₄ + CO₂ biogénique concentré (stockable) ; la fibre lignifiée, peu méthanisable, passe dans la fraction solide du digestat</p></div>
+        <div class="boucle-arrow">↓</div>
+        <div class="boucle-step"><p>🔥 Pyrolyse de la fraction solide → syngas + biochar · la fraction liquide (N, K) retourne au sol</p></div>
+        <div class="boucle-arrow">↓</div>
+        <div class="boucle-step end"><p>🌱 Plus tard : livraison directe aux unités de pyrogazéification par des planteurs déjà installés</p></div>
+      </div>
+    </div>
+    <div class="encart-vert reveal">
+      <h3>Pourquoi c'est une filière d'amorçage</h3>
+      <p>Le débouché litière est aujourd'hui, de loin, le plus rémunérateur pour un planteur (Winkler et al., 2020, comparaison sur 20 ans de quatre débouchés du miscanthus). Il finance l'implantation — le point bloquant du § 3 — avant que les unités de pyrogazéification existent. Ce marché restant limité, il n'absorbera qu'une petite part des surfaces visées : son rôle est de lancer la filière, non de s'y substituer.</p>
+    </div>
+    <div class="remarque reveal"><p>À confirmer : aucune étude publiée ne suit encore la chaîne complète litière → méthaniseur → fraction solide → pyrolyse. La fraction solide d'un fumier de miscanthus reste à caractériser (humidité après pressage, cendres, potassium, chlore, silice, soufre et azote). Un essai simple est possible dès aujourd'hui sur une exploitation en litière miscanthus livrant un méthaniseur équipé d'une séparation de phase. Sources : Chambres d'agriculture de Nouvelle-Aquitaine et de Normandie ; Réussir ; Winkler et al. (2020) ; Kiesel et al. (2017) ; Mangold et al. (2019).</p></div>
+  </div>
+</section>
+
+<!-- CARBONE & BIOCHAR -->
+<section>
+  <div class="container">
+    <div class="sec-tag reveal">10 — Carbone</div>
+    <h2 class="reveal">De la culture <em>au biochar</em></h2>
+    <p class="reveal">En associant la culture du miscanthus à la pyrogazéification Résilience et à la restitution du biochar au sol, le modèle affiche un potentiel théorique de bilan carbone global d'environ 7,2 t CO₂eq/ha/an :</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin:1.8rem 0;" class="reveal">
+      <div style="padding:1.6rem;border:1px solid rgba(82,183,136,.25);background:rgba(29,58,40,.3);">
+        <div style="font-family:var(--serif);font-size:2rem;color:var(--vert-vif);line-height:1;margin-bottom:.4rem;">~6,2 t</div>
+        <div style="font-size:.8rem;color:var(--gris);text-transform:uppercase;letter-spacing:.1em;margin-bottom:.6rem;">CO₂eq/ha/an</div>
+        <p style="font-size:.83rem;">Carbone durablement séquestré sous forme de biochar stable (ratio H/C ≤ 0,4, stabilité millénaire)</p>
+      </div>
+      <div style="padding:1.6rem;border:1px solid rgba(82,183,136,.15);background:rgba(13,31,23,.5);">
+        <div style="font-family:var(--serif);font-size:2rem;color:var(--vert-clair);line-height:1;margin-bottom:.4rem;">~1,0 t</div>
+        <div style="font-size:.8rem;color:var(--gris);text-transform:uppercase;letter-spacing:.1em;margin-bottom:.6rem;">CO₂eq/ha/an</div>
+        <p style="font-size:.83rem;">Stockage temporaire dans le sol et les rhizomes</p>
+      </div>
+    </div>
+    <div class="encart-vert reveal"><h3>S'y ajoute le CO₂ biogénique concentré</h3><p>Le CO₂ séparé lors de l'épuration du gaz du site est d'origine biologique et déjà concentré. Stocké de façon permanente, chimiquement ou en formation géologique, il constitue un retrait supplémentaire, non compté dans les chiffres ci-dessus ; valorisé en serres ou dans l'industrie, il peut remplacer du CO₂ d'origine fossile.</p></div>
+    <div class="remarque reveal"><p>Les ~6,2 t correspondent à l'objectif de conception sur une bonne terre (~13 t MS/ha) ; sur les terres marginales visées (~8 à 11 t MS/ha), l'ordre de grandeur est de ~1,3 à 5,2 t CO₂eq/ha/an selon l'hypothèse retenue (§ 7ter). Ces chiffres constituent le potentiel théorique de la filière miscanthus → pyrogazéification → biochar → sol dans le cadre Résilience. Ils seront mesurés et consolidés par les démonstrateurs avant toute intégration au bilan carbone officiel du programme.</p></div>
+  </div>
+</section>
+
+<!-- BOUCLE TERRITORIALE -->
+<section class="section-darker">
+  <div class="container">
+    <div class="sec-tag reveal">11–12 — Boucle territoriale</div>
+    <h2 class="reveal">L'unité Résilience comme <em>opérateur territorial</em></h2>
+    <p class="reveal">Au-delà de sa propre récolte, le miscanthus dans le cadre Résilience permet de structurer un nouveau modèle économique : l'économie de l'entretien autofinancé. Les rémanents et résidus de débroussaillement deviennent des intrants secondaires pour la pyrogazéification. La vente d'énergie et de biochar finance les opérations d'entretien du territoire.</p>
+
+    <div class="boucle reveal">
+      <div class="boucle-title">La boucle territoriale intégrée Résilience</div>
+      <div class="boucle-steps">
+        <div class="boucle-step start"><p>🌍 Terre fragilisée / Zone à risque incendie</p></div>
+        <div class="boucle-arrow">↓</div>
+        <div class="boucle-step"><p>🌱 Implantation du miscanthus avec coupures entretenues (préconisations Résilience + DFCI) + contrats d'entretien des espaces voisins</p></div>
+        <div class="boucle-arrow">↓</div>
+        <div class="boucle-step"><p>🚜 Production de biomasse stable contractualisée avec l'unité de pyrogazéification Résilience + collecte des résidus de débroussaillement</p></div>
+        <div class="boucle-arrow">↓</div>
+        <div class="boucle-step"><p>💶 Revenu pour l'exploitant + entretien autofinancé des coupures, cultures et forêts voisines</p></div>
+        <div class="boucle-arrow">↓</div>
+        <div class="boucle-step"><p>🏭 Pyrogazéification Résilience → Bio-CH₄ injecté réseau + Biochar + CO₂ biogénique concentré (stocké ou valorisé)</p></div>
+        <div class="boucle-arrow">↓</div>
+        <div class="boucle-step"><p>🌿 Retour du biochar au sol → Séquestration carbone permanente + amélioration agronomique</p></div>
+        <div class="boucle-arrow">↓</div>
+        <div class="boucle-step end"><p>🌲 Revenus réinjectés dans la reconstruction forestière et la reconversion agricole du territoire</p></div>
+      </div>
+    </div>
+
+    <div class="encart-vert reveal">
+      <h3>L'idée centrale du modèle Résilience</h3>
+      <p>En sécurisant le gisement de base via le miscanthus contractualisé, l'infrastructure de transformation Résilience devient pérenne. Elle peut alors proposer des contrats d'entretien aux exploitants et forestiers voisins — transformant un coût public récurrent en un service économique viable, autofinancé par la vente d'énergie et de biochar. L'unité ne vend plus seulement de l'énergie : elle fournit un <em>service d'intérêt général autofinancé</em>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TRAJECTOIRE 30 ANS -->
+<section>
+  <div class="container">
+    <div class="sec-tag reveal">14 — Trajectoire</div>
+    <h2 class="reveal">Une trajectoire <em>sur 30 ans</em></h2>
+    <div class="traj-grid reveal">
+      <div class="traj-card">
+        <div class="traj-period">Années 0–3</div>
+        <h3>Installation & transition</h3>
+        <p>Diagnostic territorial, définition des coupures avec les services DFCI, préparation des sols, implantation des rhizomes, contractualisation avec l'unité de pyrogazéification Résilience. Mobilisation des financements d'implantation.</p>
+      </div>
+      <div class="traj-card">
+        <div class="traj-period">Années 3–15</div>
+        <h3>Phase productive & gestion</h3>
+        <p>Production régulière à maturité, alimentation continue de l'unité Résilience. Entretien rigoureux des coupures. Génération de biochar restitué au sol. Financement des travaux sylvicoles. Accumulation des données réelles pour les démonstrateurs.</p>
+      </div>
+      <div class="traj-card">
+        <div class="traj-period">Années 10–30</div>
+        <h3>Évolution du territoire</h3>
+        <p>Choix selon la maturité des espaces et les données des démonstrateurs Résilience : poursuite de la culture, reconversion vers une forêt feuillue adaptée, diversification agricole sur sol régénéré, ou extension à de nouvelles parcelles.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MULTIFONCTIONNALITÉ -->
+<section class="section-dark">
+  <div class="container">
+    <div class="sec-tag reveal">15 — Synthèse</div>
+    <h2 class="reveal">Une approche <em>différente</em> d'une simple culture énergétique</h2>
+    <p class="reveal">La force du modèle Résilience réside dans la multifonctionnalité croisée de ses effets — à la condition que valorisation, gestion et entretien suivent le cahier des charges Résilience.</p>
+    <div class="multi-grid reveal">
+      <div class="multi-cell">
+        <h4>Revenu agricole stable</h4>
+        <span>contractualisé Résilience</span>
+      </div>
+      <div class="multi-cell">
+        <h4>Biomasse homogène</h4>
+        <span>débouché local assuré</span>
+      </div>
+      <div class="multi-cell">
+        <h4>Contractualisation pluriannuelle</h4>
+        <span>prix garanti long terme</span>
+      </div>
+      <div class="multi-cell">
+        <h4>Biochar, CO₂ biogénique & carbone</h4>
+        <span>bilan vérifié démonstrateurs</span>
+      </div>
+      <div class="multi-cell">
+        <h4>Gestion du risque incendie</h4>
+        <span>coupures entretenues Résilience obligatoires</span>
+      </div>
+      <div class="multi-cell">
+        <h4>Financement de la transition</h4>
+        <span>forestière et agricole</span>
+      </div>
+      <div class="multi-bottom">
+        <p>Service d'entretien territorial autofinancé par la vente d'énergie et de biochar Résilience</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONCLUSION -->
+<section>
+  <div class="container">
+    <div class="sec-tag reveal">Conclusion stratégique</div>
+    <div class="concl-box reveal">
+      <h3>Faire financer la résilience future d'un territoire par l'exploitation intelligente de sa transition</h3>
+      <p>Le miscanthus n'est pas présenté dans Résilience comme une solution universelle ni comme une monoculture de substitution. Dans le cadre du Programme Résilience 2045 — et uniquement dans ce cadre, avec valorisation locale assurée, gestion conforme aux préconisations et entretien des coupures imposé — c'est un instrument économique, climatique et territorial qui permet d'acheter du temps. La litière d'élevage lui ouvre en plus une entrée immédiate : implanté aujourd'hui pour remplacer la paille qui manque, il prépare le gisement des futures unités.</p>
+      <p>Hors de ce cadre intégré, les propriétés décrites dans ce document ne sont pas garanties. C'est précisément pourquoi les démonstrateurs Résilience testent simultanément la valorisation, la gestion, l'entretien des coupures et le bilan carbone effectif — non séparément.</p>
+    </div>
+
+    <div style="margin-top:2rem;padding:1.8rem 2.2rem;border:1px solid rgba(82,183,136,.2);background:rgba(13,31,23,.5);" class="reveal">
+      <h3 style="font-size:1rem;color:var(--vert-clair);margin-bottom:1rem;">Les quatre hypothèses à vérifier par les démonstrateurs Résilience</h3>
+      <ol style="padding-left:1.2rem;">
+        <li style="font-size:.87rem;color:rgba(240,244,241,.68);line-height:1.8;margin-bottom:.6rem;">La marge nette de 300–500 €/ha/an est effectivement atteignable avec le débouché contractualisé de l'unité Résilience dans les conditions locales (Landes, zones méditerranéennes, plaines du Centre, Lot et Aveyron).</li>
+        <li style="font-size:.87rem;color:rgba(240,244,241,.68);line-height:1.8;margin-bottom:.6rem;">Le modèle de contrat territorial — exploitant · coopérative-opérateur · unité de pyrogazéification Résilience — est juridiquement et économiquement viable, avec les coupures entretenues intégrées dans le cahier des charges.</li>
+        <li style="font-size:.87rem;color:rgba(240,244,241,.68);line-height:1.8;margin-bottom:.6rem;">Le bilan carbone effectif (~7,2 t CO₂eq/ha/an théorique) est confirmé par les mesures réelles sur les sites pilotes Résilience.</li>
+        <li style="font-size:.87rem;color:rgba(240,244,241,.68);line-height:1.8;">La chaîne litière → méthaniseur → fraction solide → pyrogazéification est techniquement viable : caractérisation de la fraction solide d'un fumier de miscanthus (humidité après pressage, cendres, potassium, chlore, silice, soufre, azote).</li>
+      </ol>
+    </div>
+
+    <div class="doc-cta reveal">
+      <div class="doc-icon">📄</div>
+      <div class="doc-info">
+        <strong>Document complet — Le miscanthus dans le modèle Résilience V2</strong>
+        <span>15 sections + 7bis, 7ter et 7quater · Conditions d'implantation · Ce que rapporte un hectare · Litière d'élevage · Ciblage territorial · Trajectoire 30 ans · Boucle territoriale · Août 2026, mis à jour novembre 2026</span>
+      </div>
+      <a href="miscanthus_resilience_v2.pdf" class="btn btn-primary" target="_blank" download style="flex-shrink:0;">⬇ Télécharger le PDF</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">Résilience 2045</div>
+  <p><a href="/">resilience2045.fr</a> · Biomasse & Territoires · Le miscanthus dans Résilience · Août 2026, mis à jour novembre 2026, révision du 1<sup>er</sup> décembre 2026 (litière d'élevage) · Diffusion libre</p>
+</footer>
+
+<script>
+const io = new IntersectionObserver(entries => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      setTimeout(() => e.target.classList.add('visible'), i * 60);
+      io.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.07 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
