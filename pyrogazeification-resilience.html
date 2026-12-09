@@ -48,6 +48,20 @@ h1 strong{font-weight:600;color:var(--vert-clair)}
 .avert p{font-size:.85rem;color:rgba(240,244,241,.72);line-height:1.75}
 .avert strong{color:var(--or-clair)}
 
+/* CHIFFRE-CLÉ CARBONE */
+.choc{background:linear-gradient(135deg,rgba(29,58,40,.55) 0%,rgba(13,31,23,.9) 100%);border-top:2px solid var(--vert-vif);border-bottom:1px solid rgba(82,183,136,.2);padding:2.4rem 3rem}
+.choc-tag{font-size:.68rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--vert-vif);margin-bottom:.6rem}
+.choc-titre{font-family:var(--serif);font-size:clamp(1.4rem,2.6vw,2.1rem);font-weight:300;line-height:1.25;margin-bottom:1.3rem;max-width:900px}
+.choc-titre strong{font-weight:600;color:var(--vert-vif)}
+.choc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin-bottom:1.2rem}
+.choc-cell{padding:1rem 1.2rem;border:1px solid rgba(82,183,136,.18);background:rgba(10,15,13,.45)}
+.choc-num{font-family:var(--serif);font-size:1.9rem;font-weight:600;line-height:1.1;color:var(--ambre)}
+.choc-num.vert{color:var(--vert-vif)}
+.choc-lab{font-size:.8rem;color:rgba(240,244,241,.7);line-height:1.5;margin-top:.3rem}
+.choc-txt{font-size:.86rem;color:rgba(240,244,241,.72);line-height:1.75;max-width:900px}
+.choc-txt strong{color:var(--vert-clair)}
+@media(max-width:700px){.choc{padding:2rem 1.3rem}}
+
 /* SECTIONS */
 section{padding:4.5rem 3rem}
 .container{max-width:1100px;margin:0 auto}
@@ -193,6 +207,21 @@ footer p{font-size:.76rem;color:var(--gris);max-width:600px;margin:.3rem auto;li
     </div>
   </div>
 </section>
+
+<!-- ═══ CHIFFRE-CLÉ : DEVENIR DU CARBONE ════════════════════════════════════ -->
+<div class="choc">
+  <div class="container">
+    <div class="choc-tag">Le chiffre clé · Devenir du carbone de la biomasse</div>
+    <div class="choc-titre">Jusqu'à <strong>la moitié environ du carbone</strong> de la biomasse traitée retiré durablement de l'atmosphère — et le même procédé produit un méthane renouvelable.</div>
+    <div class="choc-grid">
+      <div class="choc-cell"><div class="choc-num vert">10–24 %</div><div class="choc-lab">séquestré dans le biochar, pour des siècles (selon le réglage du site)</div></div>
+      <div class="choc-cell"><div class="choc-num vert">26–42 %</div><div class="choc-lab">en CO₂ biogénique concentré, séquestré s'il est stocké en géologie ou minéralisé</div></div>
+      <div class="choc-cell"><div class="choc-num">22–30 %</div><div class="choc-lab">dans le bio-CH₄ : carburant renouvelable qui remplace du fossile, puis reprend la boucle courte du carbone</div></div>
+      <div class="choc-cell"><div class="choc-num" style="color:var(--gris)">15–31 %</div><div class="choc-lab">rendu à l'atmosphère par les fumées du procédé et les pertes</div></div>
+    </div>
+    <p class="choc-txt">Laissées au sol ou brûlées par un incendie, des branches rendent la quasi-totalité de leur carbone à l'atmosphère en quelques années. Passées par la pyrogazéification, elles en retirent <strong>jusqu'à la moitié environ</strong> — environ 49 % en réglage méthane, 52 % en réglage biochar, si tout le CO₂ concentré est stocké — et fournissent un carburant pour les usages que l'électricité atteint mal : poids lourds, engins agricoles, maritime, aviation. <span style="color:var(--gris);font-size:.8rem">Ordres de grandeur déduits des valeurs de la note de référence (150 sites, ~50 % de carbone dans le bois sec).</span></p>
+  </div>
+</div>
 
 <!-- ═══ BANDEAU AVERT ═══════════════════════════════════════════════════════ -->
 <div class="avert">
@@ -593,7 +622,7 @@ footer p{font-size:.76rem;color:var(--gris);max-width:600px;margin:.3rem auto;li
 
 <footer>
   <div class="footer-logo">Programme Résilience V11</div>
-  <p>Pyrogazéification · Infrastructure centrale · Analyse technique et économique · Juin 2026</p>
+  <p>Pyrogazéification · Infrastructure centrale · Analyse technique et économique · Juin 2026 · révision du 9 décembre 2026</p>
   <p style="font-size:.7rem;color:#3a5044;margin-top:.4rem">Ordres de grandeur non encore validés par audit indépendant · Sources détaillées dans les documents techniques · Diffusion libre</p>
 </footer>
 
