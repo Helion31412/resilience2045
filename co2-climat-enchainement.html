@@ -188,6 +188,10 @@
     .chaine-txt { font-size:.78rem; line-height:1.45; color:#555; }
     .chaine-fleche { flex:0 0 auto; align-self:center; color:#9AB; font-size:1.2rem; }
     @media (max-width:700px){ .chaine-fleche{ display:none; } .chaine-etape{ flex:1 1 100%; } .chaine{ padding:0 1.2rem; } }
+    /* 7 étapes : grille 4 + 3 */
+    .chaine-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:.6rem; }
+    .chaine-fleche{ display:none; }
+    @media (max-width:700px){ .chaine-grid{ grid-template-columns:1fr 1fr; } }
     .retenir { background:#F5F8F6; border-left:4px solid var(--c, var(--vert)); border-radius:6px; padding:.8rem 1rem; font-size:.9rem; line-height:1.6; margin:0 0 1.1rem; }
     .retenir strong { color:#1B4332; }
     /* ── Card note ────────────────────────────────────────────────── */
@@ -453,7 +457,7 @@
    "mainEntityOfPage": "https://resilience2045.fr/co2-climat-enchainement.html",
    "inLanguage": "fr-FR",
    "datePublished": "2026-10-29",
-   "dateModified": "2026-11-11",
+   "dateModified": "2026-12-13",
    "author": {
     "@type": "Organization",
     "name": "Programme Résilience 2045",
@@ -500,12 +504,12 @@
     <h1>Le CO₂ et le climat :<br>l'enchaînement des phénomènes</h1>
     <p class="hero-sub">
       D'où vient le CO₂ ajouté, pourquoi il reste dans l'air, ce qui aggrave la situation, 
-      ce que donnent les trajectoires jusqu'en 2200 — et pourquoi il faut retirer durablement 
-      du CO₂ en plus de réduire les émissions. Toutes les notes du programme sur ces questions, 
+      ce que donnent les trajectoires jusqu'en 2200, ce que le climat impose déjà, ce que demandent 
+      les institutions — et pourquoi il faut retirer durablement du CO₂ en plus de réduire les émissions. Toutes les notes du programme sur ces questions, 
       rangées dans l'ordre où les phénomènes s'enchaînent.
     </p>
     <div class="hero-meta">
-      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg> Notes regroupées en cinq étapes</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg> Notes regroupées en sept étapes</span>
       <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg> Faits mesurés · scénarios · conclusions</span>
     </div>
   </div>
@@ -536,7 +540,11 @@
       <span class="chaine-fleche" aria-hidden="true">→</span>
       <a class="chaine-etape" href="#etape4" style="--c:#1566A8;"><div class="chaine-num">Étape 4</div><div class="chaine-titre">Ce que donnent les trajectoires</div><div class="chaine-txt">Arrêter les fossiles stabilise au mieux ; le CO₂ ne redescend pas seul.</div></a>
       <span class="chaine-fleche" aria-hidden="true">→</span>
-      <a class="chaine-etape" href="#etape5" style="--c:#0F6E56;"><div class="chaine-num">Étape 5</div><div class="chaine-titre">Ce qu'il faut faire</div><div class="chaine-txt">Un retrait durable, construit pendant la décarbonation.</div></a>
+      <a class="chaine-etape" href="#etape5" style="--c:#B87225;"><div class="chaine-num">Étape 5</div><div class="chaine-titre">Ce que le climat impose déjà</div><div class="chaine-txt">Canicules, manque d'eau, crues : s'adapter sans attendre.</div></a>
+      <span class="chaine-fleche" aria-hidden="true">→</span>
+      <a class="chaine-etape" href="#etape6" style="--c:#5C509A;"><div class="chaine-num">Étape 6</div><div class="chaine-titre">Ce que demandent les institutions</div><div class="chaine-txt">ONU, Europe, France : tous comptent désormais sur le retrait.</div></a>
+      <span class="chaine-fleche" aria-hidden="true">→</span>
+      <a class="chaine-etape" href="#etape7" style="--c:#0F6E56;"><div class="chaine-num">Étape 7</div><div class="chaine-titre">Ce qu'il faut faire</div><div class="chaine-txt">Un retrait durable, construit pendant la décarbonation.</div></a>
   </div>
 </div>
 
@@ -704,7 +712,47 @@
     </a>
   </div>
 
-  <h2 class="groupe-titre" id="etape5" style="color:#0F6E56;">Étape 5 — Ce qu'il faut faire : un retrait durable, préparé dès maintenant</h2>
+  <h2 class="groupe-titre" id="etape5" style="color:#B87225;">Étape 5 — Ce que le climat impose déjà : s'adapter</h2>
+  <p class="retenir" style="--c:#B87225;"><strong>À retenir :</strong> le climat a déjà changé. Canicules plus fortes, manque d'eau en été, pluies diluviennes sur des sols secs, incendies hors des zones habituelles, baisse de la puissance des centrales en été : il faut protéger les logements, les villes, les campagnes et le système électrique pendant qu'on réduit les émissions et qu'on prépare le retrait. L'adaptation ne remplace pas l'action sur le CO₂ : elle en limite les dégâts en attendant ses effets.</p>
+  <div class="mini-grid">
+    <a class="mini-card" href="proteger-le-present.html" style="border-left-color:#B87225;">
+      <div class="mini-tag" style="color:#B87225;">Page · Novembre 2026</div>
+      <div class="mini-titre">Canicules, manque d'eau, pluies diluviennes : protéger le présent</div>
+      <div class="mini-txt">Les solutions pour les logements, les villes, les campagnes et les bassins versants, jugées sur leur conception, leur entretien et leur coût réel — et des fiches territoriales.</div>
+      <span class="mini-pdf" style="color:#B87225;">Page →</span>
+    </a>
+    <a class="mini-card" href="Note_Adaptation_Canicules_Eau_Resilience_V1.pdf" target="_blank" rel="noopener" style="border-left-color:#B87225;">
+      <div class="mini-tag" style="color:#B87225;">Note pour les décideurs</div>
+      <div class="mini-titre">Canicules, eau, économie des solutions</div>
+      <div class="mini-txt">Ce qui protège vraiment, à quel coût, et dans quel ordre.</div>
+      <span class="mini-pdf" style="color:#B87225;">PDF →</span>
+    </a>
+    <a class="mini-card" href="contrainte-hydrique.html" style="border-left-color:#B87225;">
+      <div class="mini-tag" style="color:#B87225;">Page</div>
+      <div class="mini-titre">Contrainte hydrique et puissance électrique en été</div>
+      <div class="mini-txt">Quand la chaleur et le manque d'eau réduisent la production des centrales : ce qu'il faut garantir pour 2045.</div>
+      <span class="mini-pdf" style="color:#B87225;">Page →</span>
+    </a>
+  </div>
+
+  <h2 class="groupe-titre" id="etape6" style="color:#5C509A;">Étape 6 — Ce que demandent les institutions : des exigences de plus en plus pressantes</h2>
+  <p class="retenir" style="--c:#5C509A;"><strong>À retenir :</strong> l'ONU admet que le dépassement de 1,5 °C est inévitable et chiffre à ~320 milliards de tonnes le CO₂ à retirer d'ici 2100 ; l'Union européenne vise −90 % en 2040 et propose d'acheter des retraits permanents ; la France compte sur ~60 Mt d'émissions négatives en 2050, alors que son puits forestier a fortement baissé. Les trois échelons s'accordent sur le principe du retrait ; les moyens restent loin de l'échelle nécessaire.</p>
+  <div class="mini-grid">
+    <a class="mini-card" href="climat-onu-europe-france.html" style="border-left-color:#5C509A;">
+      <div class="mini-tag" style="color:#5C509A;">Page · mise à jour décembre 2026</div>
+      <div class="mini-titre">Ce que demande l'ONU, ce que prévoient l'Europe et la France</div>
+      <div class="mini-txt">Les décisions en cours, du rapport du PNUE à la SNBC 3, leurs écarts, et la place de Résilience.</div>
+      <span class="mini-pdf" style="color:#5C509A;">Page →</span>
+    </a>
+    <a class="mini-card" href="Note_Apres_COP31_Climat_Trajectoire_V1.pdf" target="_blank" rel="noopener" style="border-left-color:#5C509A;">
+      <div class="mini-tag" style="color:#5C509A;">Note d'analyse · 22 novembre 2026</div>
+      <div class="mini-titre">Après la COP31 : ce que le climat impose, et une trajectoire pour y répondre</div>
+      <div class="mini-txt">Constats de l'ONU, blocage des négociations, limites du stockage du CO₂ et propositions.</div>
+      <span class="mini-pdf" style="color:#5C509A;">PDF →</span>
+    </a>
+  </div>
+
+  <h2 class="groupe-titre" id="etape7" style="color:#0F6E56;">Étape 7 — Ce qu'il faut faire : un retrait durable, préparé dès maintenant</h2>
   <p class="retenir" style="--c:#0F6E56;"><strong>À retenir :</strong> retirer durablement, c'est remettre le carbone sous forme géologique ou minérale — stockage souterrain, minéralisation, biochar. Il faut le construire pendant la décarbonation, tant que la biomasse est disponible, et en retirer plus que l'excès présent dans l'air, car l'océan et les terres en restituent une partie. Aujourd'hui, le retrait durable n'atteint qu'environ 2 millions de tonnes par an dans le monde.</p>
   <div class="mini-grid">
     <a class="mini-card" href="Note_Sequestration_Anthropique_R2045.pdf" target="_blank" rel="noopener" style="border-left-color:#0F6E56;">
@@ -731,11 +779,23 @@
       <div class="mini-txt">Pourquoi un biochar produit à haute température stocke le carbone pendant des siècles.</div>
       <span class="mini-pdf" style="color:#0F6E56;">Page →</span>
     </a>
-    <a class="mini-card" href="climat-onu-europe-france.html" style="border-left-color:#0F6E56;">
-      <div class="mini-tag" style="color:#0F6E56;">Page · Novembre 2026</div>
-      <div class="mini-titre">Ce que demande l'ONU, ce que prévoient l'Europe et la France</div>
-      <div class="mini-txt">Les décisions en cours, du rapport du PNUE à la SNBC 3, leurs écarts, et la place de Résilience.</div>
-      <span class="mini-pdf" style="color:#0F6E56;">Page →</span>
+    <a class="mini-card" href="Biomasse_limitee_-_usage_pour_retirer_le_plus_de_carbone.pdf" target="_blank" rel="noopener" style="border-left-color:#0F6E56;">
+      <div class="mini-tag" style="color:#0F6E56;">Note complémentaire · Décembre 2026</div>
+      <div class="mini-titre">Biomasse limitée : quel usage pour retirer le plus de carbone ?</div>
+      <div class="mini-txt">Chauffage au bois, pyrogazéification, ammoniac, captage sur fumées : comparer les usages d'une ressource limitée, et réserver un stockage géologique qui n'est pas infini.</div>
+      <span class="mini-pdf" style="color:#0F6E56;">PDF →</span>
+    </a>
+    <a class="mini-card" href="Engrais_azotes_-_voies_de_production_de_l_ammoniac_en_France.pdf" target="_blank" rel="noopener" style="border-left-color:#0F6E56;">
+      <div class="mini-tag" style="color:#0F6E56;">Note complémentaire · Décembre 2026</div>
+      <div class="mini-titre">Engrais azotés : quelles voies pour produire l'ammoniac en France ?</div>
+      <div class="mini-txt">Digestat et biochar, biométhane dans les usines existantes avec stockage du CO₂, électrolyse : souveraineté agricole et retrait de carbone.</div>
+      <span class="mini-pdf" style="color:#0F6E56;">PDF →</span>
+    </a>
+    <a class="mini-card" href="Note_Payer_Carbone_Retire_V1.pdf" target="_blank" rel="noopener" style="border-left-color:#0F6E56;">
+      <div class="mini-tag" style="color:#0F6E56;">Note de position</div>
+      <div class="mini-titre">Payer le carbone retiré</div>
+      <div class="mini-txt">Rémunérer chaque tonne retirée : passer d'une économie qui pollue à une économie qui nettoie.</div>
+      <span class="mini-pdf" style="color:#0F6E56;">PDF →</span>
     </a>
     <a class="mini-card" href="notes-position-sequestration-droit.html" style="border-left-color:#0F6E56;">
       <div class="mini-tag" style="color:#0F6E56;">Page · notes de position</div>
@@ -748,7 +808,7 @@
 
 <!-- ── Footer ─────────────────────────────────────────────────────────────── -->
 <footer>
-  <strong>Programme Résilience 2045</strong> · Document de travail · Octobre 2026<br>
+  <strong>Programme Résilience 2045</strong> · Document de travail · Octobre 2026 · révision du 13 décembre 2026<br>
   <a href="https://resilience2045.fr">resilience2045.fr</a> · 
   <a href="documents-liste.html">Catalogue de documents</a>
 </footer>
