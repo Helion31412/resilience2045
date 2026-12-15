@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /Trajectoire_Cap_Methode_Verifications_Ajustements.pdf
+Disallow: /Fiche_Chiffres_Reference_Resilience_V1.pdf
+
 Sitemap: https://resilience2045.fr/sitemap.xml
 
