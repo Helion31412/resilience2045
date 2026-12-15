@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://resilience2045.fr/sitemap.xml
+Disallow: /Trajectoire_Cap_Methode_Verifications_Ajustements.pdf
