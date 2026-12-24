@@ -181,9 +181,14 @@
   .theme-card:nth-child(5){ background:linear-gradient(135deg,#F6EBD9,#EEE0C8); border:1px solid #D4B07A; }
   .theme-card:nth-child(6){ background:linear-gradient(135deg,#EDEAF7,#E2DCF2); border:1px solid #C0B4E4; }
   .theme-card:hover{ transform:translateY(-2px); box-shadow:0 6px 20px rgba(11,42,82,0.10); }
-  .th-head{display:flex;align-items:center;gap:10px;margin-bottom:6px;}
+  .th-head{display:flex;align-items:center;gap:10px;margin-bottom:8px;padding-bottom:10px;border-bottom:2px solid rgba(11,42,82,.14);}
   .th-ic{width:34px;height:34px;border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
-  .theme-card h3{font-size:15px;color:var(--navy);font-weight:700;}
+  .theme-card h3{font-size:17px;line-height:1.25;color:var(--navy);font-weight:700;}
+  /* Sous-rubriques des cartes thématiques */
+  .th-sub{display:block;font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;
+    color:#14283A;background:rgba(255,255,255,.6);border-left:4px solid var(--sub,var(--teal));
+    padding:7px 10px;margin:16px 0 4px;border-radius:0 3px 3px 0;box-shadow:0 1px 2px rgba(11,42,82,.06);}
+  .th-links > .th-sub:first-child{margin-top:4px;}
   .th-links{display:flex;flex-direction:column;}
   .th-link{
     display:flex;align-items:center;gap:6px;font-size:13px;color:#1E3040;
@@ -882,7 +887,7 @@
         </a>
 
         <!-- ── NOTES TRANSVERSALES CARBURANTS ── -->
-        <div style="font-size:10px;font-weight:700;color:rgba(82,183,136,.6);letter-spacing:.1em;text-transform:uppercase;padding:6px 0 2px;border-bottom:1px solid rgba(82,183,136,.15);margin-bottom:2px">Notes transversales — carburants &amp; émissions</div>
+        <div class="th-sub">Notes transversales — carburants &amp; émissions</div>
         <a class="th-link" href="hydrogene-ou-biomethane.html" style="background:rgba(82,183,136,.10);border-left:3px solid #52b788;padding-left:10px;font-weight:600;">
           ★ Hydrogène ou biométhane ? Comparaison chiffrée — énergie par litre, liquéfaction, réservoirs d'avion, rendements, bilan carbone<span class="badge badge-html">page</span><span class="badge" style="background:#1D6F42;color:#fff;margin-left:4px;font-size:.7rem;padding:2px 6px;border-radius:3px;">Nouveau</span><span class="arr">→</span>
         </a>
@@ -909,7 +914,7 @@
         </a>
 
         <!-- ── MOBILITÉ TERRESTRE ── -->
-        <div style="font-size:10px;font-weight:700;color:rgba(82,183,136,.6);letter-spacing:.1em;text-transform:uppercase;padding:10px 0 2px;border-bottom:1px solid rgba(82,183,136,.15);margin-bottom:2px">Mobilité terrestre</div>
+        <div class="th-sub">Mobilité terrestre</div>
         <a class="th-link" href="voiture-erev.html">
           Voiture ÉREV au bio-CH₄<span class="badge badge-html">page</span><span class="arr">→</span>
         </a>
@@ -927,7 +932,7 @@
         </a>
 
         <!-- ── AVIATION ── -->
-        <div style="font-size:10px;font-weight:700;color:rgba(82,183,136,.6);letter-spacing:.1em;text-transform:uppercase;padding:10px 0 2px;border-bottom:1px solid rgba(82,183,136,.15);margin-bottom:2px">Aviation méthane &amp; bio-GNL</div>
+        <div class="th-sub">Aviation méthane &amp; bio-GNL</div>
         <a class="th-link" href="aviation-bio-gnl.html" style="display:block;background:linear-gradient(135deg,rgba(45,106,79,.16) 0%,rgba(201,162,39,.10) 100%);border:1px solid rgba(82,183,136,.55);border-left:4px solid #52b788;padding:11px 12px;margin:6px 0 8px;line-height:1.45;">
           <span style="display:block;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#52b788;margin-bottom:3px;">★ Page de synthèse · Aviation · mise à jour novembre 2026</span>
           <strong>L'aviation au méthane : une seule filière, du régional au long-courrier</strong>
@@ -988,7 +993,7 @@
         </a>
 
         <!-- ── TRANSVERSAL SÉCURITÉ ── -->
-        <div style="font-size:10px;font-weight:700;color:rgba(82,183,136,.6);letter-spacing:.1em;text-transform:uppercase;padding:10px 0 2px;border-bottom:1px solid rgba(82,183,136,.15);margin-bottom:2px">Sécurité &amp; certification</div>
+        <div class="th-sub">Sécurité &amp; certification</div>
         <a class="th-link" href="Resilience_V11_Securite_Incendie_EREV_BioCH4.pdf" target="_blank">
           Sécurité incendie — ÉREV &amp; bio-CH₄<span class="badge badge-pdf">pdf</span><span class="arr">→</span>
         </a>
@@ -1046,7 +1051,7 @@
         </a>
 
         <!-- ── PROTÉGER LE PRÉSENT — ADAPTATION ── -->
-        <div style="font-size:10px;font-weight:700;color:#1F4E79;letter-spacing:.1em;text-transform:uppercase;padding:14px 0 2px;border-bottom:1px solid rgba(31,78,121,.25);margin-bottom:6px">Protéger le présent — adaptation</div>
+        <div class="th-sub" style="--sub:#1F4E79">Protéger le présent — adaptation</div>
         <a class="th-link" href="proteger-le-present.html" style="display:block;background:linear-gradient(135deg,rgba(31,78,121,.12) 0%,rgba(42,107,60,.08) 100%);border:1px solid rgba(31,78,121,.45);border-left:4px solid #1F4E79;padding:10px 12px;margin-bottom:8px;line-height:1.45;">
           <span style="display:block;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#1F4E79;margin-bottom:3px;">★ Nouveau · Adaptation · Novembre 2026</span>
           <strong>Canicules, manque d'eau, pluies diluviennes : protéger le présent</strong>
