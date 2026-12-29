@@ -180,6 +180,15 @@ tbody tr.subtotal td { font-weight: bold; }
 td { padding: 10px 13px; vertical-align: top; line-height: 1.5; }
 td.num { text-align: right; font-family: var(--mono); font-size: 13px; white-space: nowrap; }
 td.label { font-weight: 600; color: var(--navy); }
+thead th.num { text-align: right; }
+td.num .cell-note { display: block; white-space: normal; font-family: 'Arial', sans-serif; font-size: 11px; font-weight: normal; line-height: 1.4; color: var(--ink-soft); }
+tbody tr.total-row td .cell-note { color: rgba(255,255,255,0.75); }
+.table-besoins { table-layout: fixed; min-width: 760px; }
+.table-besoins th:first-child { width: 25%; }
+.table-besoins td.num, .table-climat td.num { white-space: normal; }
+tbody tr.row-etendu { background: var(--green-light); }
+tbody tr.row-etendu td { font-weight: bold; }
+.table-climat { table-layout: fixed; min-width: 700px; }
 .tag-vert { color: var(--green); font-weight: bold; }
 .tag-ambre { color: var(--amber); font-weight: bold; }
 .tag-rouge { color: var(--red); font-weight: bold; }
@@ -455,7 +464,7 @@ ul.doc-list li::before {
   <p class="section-tag">Partie 1</p>
   <h2>Les besoins énergétiques de la France en 2045</h2>
 
-  <p>La France consomme aujourd'hui 1 350 à 1 500 TWh d'énergie finale selon l'année, soit ~1 600 TWh en ajoutant les soutes internationales et les usages non énergétiques (chimie, plastiques). Le Programme Résilience V11 travaille sur <strong>1 600 TWh</strong> comme objectif-système 2045, intégrant les marges de sécurité stratégiques, la réindustrialisation partielle, les data centers et la production de carburants renouvelables.</p>
+  <p>La France consomme aujourd'hui 1 350 à 1 500 TWh d'énergie finale selon l'année, soit ~1 600 TWh en ajoutant les soutes internationales et les usages non énergétiques (chimie, plastiques). Le Programme Résilience V11 travaille sur <strong>1 600 TWh</strong> comme objectif-système 2045, intégrant les marges de sécurité stratégiques, la réindustrialisation partielle et la production de carburants renouvelables. Le développement récent des data centers n'est pas compté dans les 665 TWh d'électricité : son effet est évalué à part, dans la <a href="#parc-existant" style="color:var(--blue);">Partie 3</a>.</p>
 
   <div class="box box-navy">
     <p class="box-label">Point de départ — La réalité actuelle</p>
@@ -465,7 +474,7 @@ ul.doc-list li::before {
   <h3>Décomposition des besoins par secteur — Aujourd'hui et 2045</h3>
 
   <div class="tw">
-    <table>
+    <table class="table-besoins">
       <thead>
         <tr>
           <th>Secteur</th>
@@ -511,10 +520,10 @@ ul.doc-list li::before {
         </tr>
         <tr>
           <td class="label">Aviation — VTOL électrique + régionaux, moyen et long-courrier bio-CH₄<br><span style="font-size:12px;color:var(--ink-soft);font-weight:normal;">⚠ TWh non comparables — rendements différents (élec. ~85 % / GNL ~30–35 %)</span></td>
-          <td class="num">~75 (kéro fossile — vols intérieurs + internationaux)</td>
-          <td class="num">75 (kéro fossile — aucune solution ✗)</td>
-          <td class="num">~10 TWh élec.<br><span style="font-size:11px;color:var(--ink-soft);">(VTOL + court-courrier — rdt ~85 %)</span></td>
-          <td class="num">~80 TWh bio-CH₄<br><span style="font-size:11px;color:var(--ink-soft);">(régionaux, moyen et long-courrier — Note Aviation V11.1)</span></td>
+          <td class="num">~75<span class="cell-note">(kéro fossile — vols intérieurs + internationaux)</span></td>
+          <td class="num">75<span class="cell-note">(kéro fossile — aucune solution ✗)</span></td>
+          <td class="num">~10 TWh élec.<span class="cell-note">(VTOL + court-courrier — rdt ~85 %)</span></td>
+          <td class="num">~80 TWh <span style="white-space:nowrap;">bio-CH₄</span><span class="cell-note">(régionaux, moyen et long-courrier — Note Aviation V11.1)</span></td>
           <td class="num">—</td>
         </tr>
         <tr>
@@ -527,10 +536,10 @@ ul.doc-list li::before {
         </tr>
         <tr class="total-row">
           <td>TOTAL</td>
-          <td class="num">~1 600 TWh<br><span style="font-size:11px;color:var(--ink-soft);">(dont ~75 non énergétiques)</span></td>
-          <td class="num">~720 TWh + 75 kéro</td>
+          <td class="num">~1 600 TWh<span class="cell-note">(dont ~75 non énergétiques)</span></td>
+          <td class="num">~720 TWh<span class="cell-note">+ 75 kéro</span></td>
           <td class="num">665 TWh</td>
-          <td class="num">~265 TWh<br><span style="font-size:11px;color:var(--ink-soft);">(~290 TWh avec le soutien réseau hivernal)</span></td>
+          <td class="num">~265 TWh<span class="cell-note">(~290 TWh avec le soutien réseau hivernal)</span></td>
           <td class="num">50 TWh</td>
         </tr>
       </tbody>
@@ -864,10 +873,25 @@ ul.doc-list li::before {
     <p><strong>Bio-CH₄ en complément structurel (~290 TWh)</strong> : pas un secours aléatoire mais un vecteur dédié à la mobilité lourde (~75 TWh PL), l'aviation (~80 TWh, tous segments), l'industrie haute température et les tracteurs ÉREV (~35 TWh), et la réserve de puissance pour les 5 situations critiques résiduelles (~75 TWh ÉREV VL + ~25 TWh de soutien réseau hivernal).</p>
   </div>
 
-  <div class="box box-amber" style="margin-top:20px;">
-    <p class="box-label">Et si le parc existant durait 80 ans ?</p>
-    <p>La PPE Résilience retient une exploitation du parc existant limitée à 60 ans : la série 900 MW s'arrête avant 2045 et il reste ~30 GW de parc existant, complétés par 14 EPR2. Certains candidats à l'élection présidentielle envisagent une exploitation à 80 ans. La note de sensibilité mesure ce que cela change : besoin d'EPR2 en 2045, dépendance au facteur de charge d'un parc très âgé, risque de défaut commun sur une série de réacteurs identiques, cadence de renouvellement après 2045 et sécurité d'une société essentiellement électrique.</p>
-    <p><a href="Note_Variante_Parc_Nucleaire_80ans_V1.pdf" target="_blank" style="font-weight:700;">Note « Variante parc nucléaire à 80 ans » (PDF, 10 p.) →</a></p>
+  <div class="box box-amber" id="parc-existant" style="margin-top:20px;">
+    <p class="box-label">Actualisation du 29 décembre 2026 — Prolongation du parc et data centers</p>
+    <p>La PPE Résilience garde sa référence : parc existant limité à 60 ans (~30 GW en 2045) et 14 EPR2. Deux éléments récents conduisent à examiner aussi une <strong>trajectoire de prolongation</strong> : le calendrier d'EDF, qui prévoit six EPR2 d'ici 2043 et non quatorze, et l'essor des data centers, estimés par RTE à ~50 TWh en 2050 (point d'étape de décembre 2026).</p>
+    <p>Cette trajectoire associe le parc existant prolongé (~59 GW), 6 EPR2 en service en 2045, les renouvelables et l'hydraulique déjà prévus (~325 TWh), puis 8 EPR2 mis en service après 2045. Le besoin de production passe de ~725 à ~775 TWh avec les data centers.</p>
+    <div class="tw">
+      <table>
+        <thead><tr><th>En 2045, avec 6 EPR2</th><th class="num">Production totale</th><th class="num">Écart au besoin (~775 TWh)</th></tr></thead>
+        <tbody>
+          <tr><td class="label">Parc prolongé, facteur de charge 85,9 %</td><td class="num">~843 TWh</td><td class="num tag-vert">~+68 TWh</td></tr>
+          <tr><td class="label">Parc prolongé, facteur de charge 80 %</td><td class="num">~808 TWh</td><td class="num tag-vert">~+33 TWh</td></tr>
+          <tr><td class="label">Parc prolongé, facteur de charge 75 %</td><td class="num">~778 TWh</td><td class="num tag-ambre">équilibre</td></tr>
+          <tr><td class="label">Parc prolongé, facteur de charge 70 %</td><td class="num">~747 TWh</td><td class="num tag-rouge">~−28 TWh</td></tr>
+          <tr><td class="label">Série 900 MW arrêtée à 60 ans, facteur de charge 85,9 %</td><td class="num">~625 TWh</td><td class="num tag-rouge">~−150 TWh</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>Ce que cela montre.</strong> En 2045, les réacteurs de 900 MW auront 58 à 68 ans : l'enjeu est d'abord de dépasser 60 ans, réacteur par réacteur et sur décision de l'autorité de sûreté ; la question des 80 ans ne se posera qu'à partir de 2057. La prolongation devient le levier principal, sans être une garantie : un défaut commun à la série ou une disponibilité insuffisante suffirait à rompre l'équilibre. Le lancement des EPR2 reste donc nécessaire, et le bio-CH₄ libère ~55 TWh d'électricité par rapport au tout-électrique, soit à peu près la consommation attendue des data centers.</p>
+    <p style="font-size:13px;color:var(--ink-soft);">Ordres de grandeur annuels, à confirmer par une simulation horaire sur plusieurs semaines d'hiver. Le coût de la prolongation n'est pas compris dans le tableau d'investissement de la Partie 4.</p>
+    <p><a href="Note_Variante_Parc_Nucleaire_80ans_V1.pdf" target="_blank" style="font-weight:700;">Pour le détail (risques, défaut commun, renouvellement) : note « Variante parc nucléaire à 80 ans » (PDF, 10 p.) →</a></p>
   </div>
 </section>
 
@@ -973,7 +997,7 @@ ul.doc-list li::before {
         <tr class="subtotal">
           <td>Sous-total infrastructure</td>
           <td class="num">—</td>
-          <td class="num">98–126 Md€</td>
+          <td class="num">103–136 Md€</td>
           <td>—</td>
           <td>—</td>
         </tr>
@@ -1234,7 +1258,7 @@ ul.doc-list li::before {
   <h3>Les quatre mécanismes de contribution climatique de Résilience</h3>
 
   <div class="tw">
-    <table>
+    <table class="table-climat">
       <thead>
         <tr>
           <th>Mécanisme</th>
@@ -1280,7 +1304,7 @@ ul.doc-list li::before {
           <td>Biochar certifié + CO₂ biogénique concentré stocké géologiquement (sites de pyrogazéification et grandes unités de méthanisation) + biochar de digestats. Objectif à l'optimum, atteignable dans les deux réglages des sites — sans gisements complémentaires.</td>
           <td>Croissant avec le déploiement</td>
         </tr>
-        <tr class="total-row" style="background:rgba(45,106,79,.08);">
+        <tr class="row-etendu">
           <td>Bilan carbone net 2045 — scénario étendu</td>
           <td class="num">jusqu'à −80 Mt CO₂eq/an</td>
           <td>Scénario central + gisements complémentaires niveau 2 (miscanthus sur terres en déprise, zones post-incendie, reconversion viticole) → biochar additionnel. Potentiel prospectif, non inclus dans le scénario central V11.</td>
