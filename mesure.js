@@ -99,6 +99,24 @@
     document.body.appendChild(p);
   }
 
+  /* Ouverture d'un PDF ou d'un document Word : comptée comme une page vue, sous le titre « PDF — nom du fichier ». */
+  function compterDocument(e) {
+    if (!charge || lire() !== 'oui' || (e.type === 'auxclick' && e.button !== 1)) return;
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var m = /\/([^\/]+)\.(pdf|docx)$/i.exec(a.pathname || '');
+    if (!m) return;
+    var nom = m[1];
+    try { nom = decodeURIComponent(nom); } catch (x) {}
+    window.gtag('event', 'page_view', {
+      page_title: m[2].toUpperCase() + ' — ' + nom,
+      page_location: a.href.split('#')[0],
+      page_referrer: location.href
+    });
+  }
+  document.addEventListener('click', compterDocument, true);
+  document.addEventListener('auxclick', compterDocument, true);
+
   var choix = lire();
   if (choix === 'oui') charger();
   function pret() { lien(); if (!lire()) bandeau(); }
